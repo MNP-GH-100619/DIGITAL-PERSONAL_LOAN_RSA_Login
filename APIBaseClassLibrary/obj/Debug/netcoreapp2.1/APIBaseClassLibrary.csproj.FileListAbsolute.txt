@@ -1,0 +1,150 @@
+C:\Users\100889\Source\Workspaces\Workspace\LMS\LMSPersonal-branch\APIBaseClassLibrary\bin\Debug\netcoreapp2.1\APIBaseClassLibrary.deps.json
+C:\Users\100889\Source\Workspaces\Workspace\LMS\LMSPersonal-branch\APIBaseClassLibrary\bin\Debug\netcoreapp2.1\APIBaseClassLibrary.runtimeconfig.json
+C:\Users\100889\Source\Workspaces\Workspace\LMS\LMSPersonal-branch\APIBaseClassLibrary\bin\Debug\netcoreapp2.1\APIBaseClassLibrary.runtimeconfig.dev.json
+C:\Users\100889\Source\Workspaces\Workspace\LMS\LMSPersonal-branch\APIBaseClassLibrary\bin\Debug\netcoreapp2.1\APIBaseClassLibrary.dll
+C:\Users\100889\Source\Workspaces\Workspace\LMS\LMSPersonal-branch\APIBaseClassLibrary\bin\Debug\netcoreapp2.1\APIBaseClassLibrary.pdb
+C:\Users\100889\Source\Workspaces\Workspace\LMS\LMSPersonal-branch\APIBaseClassLibrary\bin\Debug\netcoreapp2.1\DataAccessLibrary.dll
+C:\Users\100889\Source\Workspaces\Workspace\LMS\LMSPersonal-branch\APIBaseClassLibrary\bin\Debug\netcoreapp2.1\GlobalValues.dll
+C:\Users\100889\Source\Workspaces\Workspace\LMS\LMSPersonal-branch\APIBaseClassLibrary\bin\Debug\netcoreapp2.1\DataAccessLibrary.pdb
+C:\Users\100889\Source\Workspaces\Workspace\LMS\LMSPersonal-branch\APIBaseClassLibrary\bin\Debug\netcoreapp2.1\GlobalValues.pdb
+C:\Users\100889\Source\Workspaces\Workspace\LMS\LMSPersonal-branch\APIBaseClassLibrary\obj\Debug\netcoreapp2.1\APIBaseClassLibrary.csprojAssemblyReference.cache
+C:\Users\100889\Source\Workspaces\Workspace\LMS\LMSPersonal-branch\APIBaseClassLibrary\obj\Debug\netcoreapp2.1\APIBaseClassLibrary.csproj.CoreCompileInputs.cache
+C:\Users\100889\Source\Workspaces\Workspace\LMS\LMSPersonal-branch\APIBaseClassLibrary\obj\Debug\netcoreapp2.1\APIBaseClassLibrary.AssemblyInfoInputs.cache
+C:\Users\100889\Source\Workspaces\Workspace\LMS\LMSPersonal-branch\APIBaseClassLibrary\obj\Debug\netcoreapp2.1\APIBaseClassLibrary.AssemblyInfo.cs
+C:\Users\100889\Source\Workspaces\Workspace\LMS\LMSPersonal-branch\APIBaseClassLibrary\obj\Debug\netcoreapp2.1\APIBaseClassLibrary.csproj.CopyComplete
+C:\Users\100889\Source\Workspaces\Workspace\LMS\LMSPersonal-branch\APIBaseClassLibrary\obj\Debug\netcoreapp2.1\APIBaseClassLibrary.dll
+C:\Users\100889\Source\Workspaces\Workspace\LMS\LMSPersonal-branch\APIBaseClassLibrary\obj\Debug\netcoreapp2.1\APIBaseClassLibrary.pdb
+C:\Users\100889\Desktop\new Projects\LMSPersonal-branch\APIBaseClassLibrary\bin\Debug\netcoreapp2.1\APIBaseClassLibrary.deps.json
+C:\Users\100889\Desktop\new Projects\LMSPersonal-branch\APIBaseClassLibrary\bin\Debug\netcoreapp2.1\APIBaseClassLibrary.runtimeconfig.json
+C:\Users\100889\Desktop\new Projects\LMSPersonal-branch\APIBaseClassLibrary\bin\Debug\netcoreapp2.1\APIBaseClassLibrary.runtimeconfig.dev.json
+C:\Users\100889\Desktop\new Projects\LMSPersonal-branch\APIBaseClassLibrary\bin\Debug\netcoreapp2.1\APIBaseClassLibrary.dll
+C:\Users\100889\Desktop\new Projects\LMSPersonal-branch\APIBaseClassLibrary\bin\Debug\netcoreapp2.1\APIBaseClassLibrary.pdb
+C:\Users\100889\Desktop\new Projects\LMSPersonal-branch\APIBaseClassLibrary\bin\Debug\netcoreapp2.1\DataAccessLibrary.dll
+C:\Users\100889\Desktop\new Projects\LMSPersonal-branch\APIBaseClassLibrary\bin\Debug\netcoreapp2.1\GlobalValues.dll
+C:\Users\100889\Desktop\new Projects\LMSPersonal-branch\APIBaseClassLibrary\bin\Debug\netcoreapp2.1\DataAccessLibrary.pdb
+C:\Users\100889\Desktop\new Projects\LMSPersonal-branch\APIBaseClassLibrary\bin\Debug\netcoreapp2.1\GlobalValues.pdb
+C:\Users\100889\Desktop\new Projects\LMSPersonal-branch\APIBaseClassLibrary\obj\Debug\netcoreapp2.1\APIBaseClassLibrary.csprojAssemblyReference.cache
+C:\Users\100889\Desktop\new Projects\LMSPersonal-branch\APIBaseClassLibrary\obj\Debug\netcoreapp2.1\APIBaseClassLibrary.csproj.CoreCompileInputs.cache
+C:\Users\100889\Desktop\new Projects\LMSPersonal-branch\APIBaseClassLibrary\obj\Debug\netcoreapp2.1\APIBaseClassLibrary.AssemblyInfoInputs.cache
+C:\Users\100889\Desktop\new Projects\LMSPersonal-branch\APIBaseClassLibrary\obj\Debug\netcoreapp2.1\APIBaseClassLibrary.AssemblyInfo.cs
+C:\Users\100889\Desktop\new Projects\LMSPersonal-branch\APIBaseClassLibrary\obj\Debug\netcoreapp2.1\APIBaseClassLibrary.csproj.CopyComplete
+C:\Users\100889\Desktop\new Projects\LMSPersonal-branch\APIBaseClassLibrary\obj\Debug\netcoreapp2.1\APIBaseClassLibrary.dll
+C:\Users\100889\Desktop\new Projects\LMSPersonal-branch\APIBaseClassLibrary\obj\Debug\netcoreapp2.1\APIBaseClassLibrary.pdb
+C:\Users\100889\Desktop\New folder\LMSPersonal-branch\LMSPersonal-branch\APIBaseClassLibrary\bin\Debug\netcoreapp2.1\APIBaseClassLibrary.deps.json
+C:\Users\100889\Desktop\New folder\LMSPersonal-branch\LMSPersonal-branch\APIBaseClassLibrary\bin\Debug\netcoreapp2.1\APIBaseClassLibrary.runtimeconfig.json
+C:\Users\100889\Desktop\New folder\LMSPersonal-branch\LMSPersonal-branch\APIBaseClassLibrary\bin\Debug\netcoreapp2.1\APIBaseClassLibrary.runtimeconfig.dev.json
+C:\Users\100889\Desktop\New folder\LMSPersonal-branch\LMSPersonal-branch\APIBaseClassLibrary\bin\Debug\netcoreapp2.1\APIBaseClassLibrary.dll
+C:\Users\100889\Desktop\New folder\LMSPersonal-branch\LMSPersonal-branch\APIBaseClassLibrary\bin\Debug\netcoreapp2.1\APIBaseClassLibrary.pdb
+C:\Users\100889\Desktop\New folder\LMSPersonal-branch\LMSPersonal-branch\APIBaseClassLibrary\bin\Debug\netcoreapp2.1\DataAccessLibrary.dll
+C:\Users\100889\Desktop\New folder\LMSPersonal-branch\LMSPersonal-branch\APIBaseClassLibrary\bin\Debug\netcoreapp2.1\GlobalValues.dll
+C:\Users\100889\Desktop\New folder\LMSPersonal-branch\LMSPersonal-branch\APIBaseClassLibrary\bin\Debug\netcoreapp2.1\DataAccessLibrary.pdb
+C:\Users\100889\Desktop\New folder\LMSPersonal-branch\LMSPersonal-branch\APIBaseClassLibrary\bin\Debug\netcoreapp2.1\GlobalValues.pdb
+C:\Users\100889\Desktop\New folder\LMSPersonal-branch\LMSPersonal-branch\APIBaseClassLibrary\obj\Debug\netcoreapp2.1\APIBaseClassLibrary.csprojAssemblyReference.cache
+C:\Users\100889\Desktop\New folder\LMSPersonal-branch\LMSPersonal-branch\APIBaseClassLibrary\obj\Debug\netcoreapp2.1\APIBaseClassLibrary.csproj.CoreCompileInputs.cache
+C:\Users\100889\Desktop\New folder\LMSPersonal-branch\LMSPersonal-branch\APIBaseClassLibrary\obj\Debug\netcoreapp2.1\APIBaseClassLibrary.AssemblyInfoInputs.cache
+C:\Users\100889\Desktop\New folder\LMSPersonal-branch\LMSPersonal-branch\APIBaseClassLibrary\obj\Debug\netcoreapp2.1\APIBaseClassLibrary.AssemblyInfo.cs
+C:\Users\100889\Desktop\New folder\LMSPersonal-branch\LMSPersonal-branch\APIBaseClassLibrary\obj\Debug\netcoreapp2.1\APIBaseClassLibrary.csproj.CopyComplete
+C:\Users\100889\Desktop\New folder\LMSPersonal-branch\LMSPersonal-branch\APIBaseClassLibrary\obj\Debug\netcoreapp2.1\APIBaseClassLibrary.dll
+C:\Users\100889\Desktop\New folder\LMSPersonal-branch\LMSPersonal-branch\APIBaseClassLibrary\obj\Debug\netcoreapp2.1\APIBaseClassLibrary.pdb
+C:\Users\100889\Desktop\Personal loan Vapt\LMSPersonal-branch\LMSPersonal-branch\APIBaseClassLibrary\bin\Debug\netcoreapp2.1\APIBaseClassLibrary.deps.json
+C:\Users\100889\Desktop\Personal loan Vapt\LMSPersonal-branch\LMSPersonal-branch\APIBaseClassLibrary\bin\Debug\netcoreapp2.1\APIBaseClassLibrary.runtimeconfig.json
+C:\Users\100889\Desktop\Personal loan Vapt\LMSPersonal-branch\LMSPersonal-branch\APIBaseClassLibrary\bin\Debug\netcoreapp2.1\APIBaseClassLibrary.runtimeconfig.dev.json
+C:\Users\100889\Desktop\Personal loan Vapt\LMSPersonal-branch\LMSPersonal-branch\APIBaseClassLibrary\bin\Debug\netcoreapp2.1\APIBaseClassLibrary.dll
+C:\Users\100889\Desktop\Personal loan Vapt\LMSPersonal-branch\LMSPersonal-branch\APIBaseClassLibrary\bin\Debug\netcoreapp2.1\APIBaseClassLibrary.pdb
+C:\Users\100889\Desktop\Personal loan Vapt\LMSPersonal-branch\LMSPersonal-branch\APIBaseClassLibrary\bin\Debug\netcoreapp2.1\DataAccessLibrary.dll
+C:\Users\100889\Desktop\Personal loan Vapt\LMSPersonal-branch\LMSPersonal-branch\APIBaseClassLibrary\bin\Debug\netcoreapp2.1\GlobalValues.dll
+C:\Users\100889\Desktop\Personal loan Vapt\LMSPersonal-branch\LMSPersonal-branch\APIBaseClassLibrary\bin\Debug\netcoreapp2.1\DataAccessLibrary.pdb
+C:\Users\100889\Desktop\Personal loan Vapt\LMSPersonal-branch\LMSPersonal-branch\APIBaseClassLibrary\bin\Debug\netcoreapp2.1\GlobalValues.pdb
+C:\Users\100889\Desktop\Personal loan Vapt\LMSPersonal-branch\LMSPersonal-branch\APIBaseClassLibrary\obj\Debug\netcoreapp2.1\APIBaseClassLibrary.csprojAssemblyReference.cache
+C:\Users\100889\Desktop\Personal loan Vapt\LMSPersonal-branch\LMSPersonal-branch\APIBaseClassLibrary\obj\Debug\netcoreapp2.1\APIBaseClassLibrary.csproj.CoreCompileInputs.cache
+C:\Users\100889\Desktop\Personal loan Vapt\LMSPersonal-branch\LMSPersonal-branch\APIBaseClassLibrary\obj\Debug\netcoreapp2.1\APIBaseClassLibrary.AssemblyInfoInputs.cache
+C:\Users\100889\Desktop\Personal loan Vapt\LMSPersonal-branch\LMSPersonal-branch\APIBaseClassLibrary\obj\Debug\netcoreapp2.1\APIBaseClassLibrary.AssemblyInfo.cs
+C:\Users\100889\Desktop\Personal loan Vapt\LMSPersonal-branch\LMSPersonal-branch\APIBaseClassLibrary\obj\Debug\netcoreapp2.1\APIBaseClassLibrary.csproj.CopyComplete
+C:\Users\100889\Desktop\Personal loan Vapt\LMSPersonal-branch\LMSPersonal-branch\APIBaseClassLibrary\obj\Debug\netcoreapp2.1\APIBaseClassLibrary.dll
+C:\Users\100889\Desktop\Personal loan Vapt\LMSPersonal-branch\LMSPersonal-branch\APIBaseClassLibrary\obj\Debug\netcoreapp2.1\APIBaseClassLibrary.pdb
+C:\Users\101110\Desktop\Aug_Cibil_Rejection_Data\LMSPersonal-branch\LMSPersonal-branch\APIBaseClassLibrary\bin\Debug\netcoreapp2.1\APIBaseClassLibrary.deps.json
+C:\Users\101110\Desktop\Aug_Cibil_Rejection_Data\LMSPersonal-branch\LMSPersonal-branch\APIBaseClassLibrary\bin\Debug\netcoreapp2.1\APIBaseClassLibrary.runtimeconfig.json
+C:\Users\101110\Desktop\Aug_Cibil_Rejection_Data\LMSPersonal-branch\LMSPersonal-branch\APIBaseClassLibrary\bin\Debug\netcoreapp2.1\APIBaseClassLibrary.runtimeconfig.dev.json
+C:\Users\101110\Desktop\Aug_Cibil_Rejection_Data\LMSPersonal-branch\LMSPersonal-branch\APIBaseClassLibrary\bin\Debug\netcoreapp2.1\APIBaseClassLibrary.dll
+C:\Users\101110\Desktop\Aug_Cibil_Rejection_Data\LMSPersonal-branch\LMSPersonal-branch\APIBaseClassLibrary\bin\Debug\netcoreapp2.1\APIBaseClassLibrary.pdb
+C:\Users\101110\Desktop\Aug_Cibil_Rejection_Data\LMSPersonal-branch\LMSPersonal-branch\APIBaseClassLibrary\bin\Debug\netcoreapp2.1\DataAccessLibrary.dll
+C:\Users\101110\Desktop\Aug_Cibil_Rejection_Data\LMSPersonal-branch\LMSPersonal-branch\APIBaseClassLibrary\bin\Debug\netcoreapp2.1\GlobalValues.dll
+C:\Users\101110\Desktop\Aug_Cibil_Rejection_Data\LMSPersonal-branch\LMSPersonal-branch\APIBaseClassLibrary\bin\Debug\netcoreapp2.1\DataAccessLibrary.pdb
+C:\Users\101110\Desktop\Aug_Cibil_Rejection_Data\LMSPersonal-branch\LMSPersonal-branch\APIBaseClassLibrary\bin\Debug\netcoreapp2.1\GlobalValues.pdb
+C:\Users\101110\Desktop\Aug_Cibil_Rejection_Data\LMSPersonal-branch\LMSPersonal-branch\APIBaseClassLibrary\obj\Debug\netcoreapp2.1\APIBaseClassLibrary.csprojAssemblyReference.cache
+C:\Users\101110\Desktop\Aug_Cibil_Rejection_Data\LMSPersonal-branch\LMSPersonal-branch\APIBaseClassLibrary\obj\Debug\netcoreapp2.1\APIBaseClassLibrary.csproj.CoreCompileInputs.cache
+C:\Users\101110\Desktop\Aug_Cibil_Rejection_Data\LMSPersonal-branch\LMSPersonal-branch\APIBaseClassLibrary\obj\Debug\netcoreapp2.1\APIBaseClassLibrary.AssemblyInfoInputs.cache
+C:\Users\101110\Desktop\Aug_Cibil_Rejection_Data\LMSPersonal-branch\LMSPersonal-branch\APIBaseClassLibrary\obj\Debug\netcoreapp2.1\APIBaseClassLibrary.AssemblyInfo.cs
+C:\Users\101110\Desktop\Aug_Cibil_Rejection_Data\LMSPersonal-branch\LMSPersonal-branch\APIBaseClassLibrary\obj\Debug\netcoreapp2.1\APIBaseClassLibrary.csproj.CopyComplete
+C:\Users\101110\Desktop\Aug_Cibil_Rejection_Data\LMSPersonal-branch\LMSPersonal-branch\APIBaseClassLibrary\obj\Debug\netcoreapp2.1\APIBaseClassLibrary.dll
+C:\Users\101110\Desktop\Aug_Cibil_Rejection_Data\LMSPersonal-branch\LMSPersonal-branch\APIBaseClassLibrary\obj\Debug\netcoreapp2.1\APIBaseClassLibrary.pdb
+D:\Finals\VAPT\dplapis\APIBaseClassLibrary\bin\Debug\netcoreapp2.1\APIBaseClassLibrary.deps.json
+D:\Finals\VAPT\dplapis\APIBaseClassLibrary\bin\Debug\netcoreapp2.1\APIBaseClassLibrary.runtimeconfig.json
+D:\Finals\VAPT\dplapis\APIBaseClassLibrary\bin\Debug\netcoreapp2.1\APIBaseClassLibrary.runtimeconfig.dev.json
+D:\Finals\VAPT\dplapis\APIBaseClassLibrary\bin\Debug\netcoreapp2.1\APIBaseClassLibrary.dll
+D:\Finals\VAPT\dplapis\APIBaseClassLibrary\bin\Debug\netcoreapp2.1\APIBaseClassLibrary.pdb
+D:\Finals\VAPT\dplapis\APIBaseClassLibrary\bin\Debug\netcoreapp2.1\DataAccessLibrary.dll
+D:\Finals\VAPT\dplapis\APIBaseClassLibrary\bin\Debug\netcoreapp2.1\GlobalValues.dll
+D:\Finals\VAPT\dplapis\APIBaseClassLibrary\bin\Debug\netcoreapp2.1\DataAccessLibrary.pdb
+D:\Finals\VAPT\dplapis\APIBaseClassLibrary\bin\Debug\netcoreapp2.1\GlobalValues.pdb
+D:\Finals\VAPT\dplapis\APIBaseClassLibrary\obj\Debug\netcoreapp2.1\APIBaseClassLibrary.csprojAssemblyReference.cache
+D:\Finals\VAPT\dplapis\APIBaseClassLibrary\obj\Debug\netcoreapp2.1\APIBaseClassLibrary.csproj.CoreCompileInputs.cache
+D:\Finals\VAPT\dplapis\APIBaseClassLibrary\obj\Debug\netcoreapp2.1\APIBaseClassLibrary.AssemblyInfoInputs.cache
+D:\Finals\VAPT\dplapis\APIBaseClassLibrary\obj\Debug\netcoreapp2.1\APIBaseClassLibrary.AssemblyInfo.cs
+D:\Finals\VAPT\dplapis\APIBaseClassLibrary\obj\Debug\netcoreapp2.1\APIBaseClassLibrary.csproj.CopyComplete
+D:\Finals\VAPT\dplapis\APIBaseClassLibrary\obj\Debug\netcoreapp2.1\APIBaseClassLibrary.dll
+D:\Finals\VAPT\dplapis\APIBaseClassLibrary\obj\Debug\netcoreapp2.1\APIBaseClassLibrary.pdb
+D:\Procedure Backup\Customer Mergin\dplapis\APIBaseClassLibrary\bin\Debug\netcoreapp2.1\APIBaseClassLibrary.deps.json
+D:\Procedure Backup\Customer Mergin\dplapis\APIBaseClassLibrary\bin\Debug\netcoreapp2.1\APIBaseClassLibrary.runtimeconfig.json
+D:\Procedure Backup\Customer Mergin\dplapis\APIBaseClassLibrary\bin\Debug\netcoreapp2.1\APIBaseClassLibrary.runtimeconfig.dev.json
+D:\Procedure Backup\Customer Mergin\dplapis\APIBaseClassLibrary\bin\Debug\netcoreapp2.1\APIBaseClassLibrary.dll
+D:\Procedure Backup\Customer Mergin\dplapis\APIBaseClassLibrary\bin\Debug\netcoreapp2.1\APIBaseClassLibrary.pdb
+D:\Procedure Backup\Customer Mergin\dplapis\APIBaseClassLibrary\bin\Debug\netcoreapp2.1\DataAccessLibrary.dll
+D:\Procedure Backup\Customer Mergin\dplapis\APIBaseClassLibrary\bin\Debug\netcoreapp2.1\GlobalValues.dll
+D:\Procedure Backup\Customer Mergin\dplapis\APIBaseClassLibrary\bin\Debug\netcoreapp2.1\DataAccessLibrary.pdb
+D:\Procedure Backup\Customer Mergin\dplapis\APIBaseClassLibrary\bin\Debug\netcoreapp2.1\GlobalValues.pdb
+D:\Procedure Backup\Customer Mergin\dplapis\APIBaseClassLibrary\obj\Debug\netcoreapp2.1\APIBaseClassLibrary.csproj.AssemblyReference.cache
+D:\Procedure Backup\Customer Mergin\dplapis\APIBaseClassLibrary\obj\Debug\netcoreapp2.1\APIBaseClassLibrary.GeneratedMSBuildEditorConfig.editorconfig
+D:\Procedure Backup\Customer Mergin\dplapis\APIBaseClassLibrary\obj\Debug\netcoreapp2.1\APIBaseClassLibrary.AssemblyInfoInputs.cache
+D:\Procedure Backup\Customer Mergin\dplapis\APIBaseClassLibrary\obj\Debug\netcoreapp2.1\APIBaseClassLibrary.AssemblyInfo.cs
+D:\Procedure Backup\Customer Mergin\dplapis\APIBaseClassLibrary\obj\Debug\netcoreapp2.1\APIBaseClassLibrary.csproj.CoreCompileInputs.cache
+D:\Procedure Backup\Customer Mergin\dplapis\APIBaseClassLibrary\obj\Debug\netcoreapp2.1\APIBaseC.E9A45CA6.Up2Date
+D:\Procedure Backup\Customer Mergin\dplapis\APIBaseClassLibrary\obj\Debug\netcoreapp2.1\APIBaseClassLibrary.dll
+D:\Procedure Backup\Customer Mergin\dplapis\APIBaseClassLibrary\obj\Debug\netcoreapp2.1\APIBaseClassLibrary.pdb
+D:\Procedure Backup\Customer Mergin\dplapis\APIBaseClassLibrary\obj\Debug\netcoreapp2.1\APIBaseClassLibrary.genruntimeconfig.cache
+D:\IS Audit DPL\dplapis\APIBaseClassLibrary\bin\Debug\netcoreapp2.1\APIBaseClassLibrary.deps.json
+D:\IS Audit DPL\dplapis\APIBaseClassLibrary\bin\Debug\netcoreapp2.1\APIBaseClassLibrary.runtimeconfig.json
+D:\IS Audit DPL\dplapis\APIBaseClassLibrary\bin\Debug\netcoreapp2.1\APIBaseClassLibrary.runtimeconfig.dev.json
+D:\IS Audit DPL\dplapis\APIBaseClassLibrary\bin\Debug\netcoreapp2.1\APIBaseClassLibrary.dll
+D:\IS Audit DPL\dplapis\APIBaseClassLibrary\bin\Debug\netcoreapp2.1\APIBaseClassLibrary.pdb
+D:\IS Audit DPL\dplapis\APIBaseClassLibrary\bin\Debug\netcoreapp2.1\DataAccessLibrary.dll
+D:\IS Audit DPL\dplapis\APIBaseClassLibrary\bin\Debug\netcoreapp2.1\GlobalValues.dll
+D:\IS Audit DPL\dplapis\APIBaseClassLibrary\bin\Debug\netcoreapp2.1\DataAccessLibrary.pdb
+D:\IS Audit DPL\dplapis\APIBaseClassLibrary\bin\Debug\netcoreapp2.1\GlobalValues.pdb
+D:\IS Audit DPL\dplapis\APIBaseClassLibrary\obj\Debug\netcoreapp2.1\APIBaseClassLibrary.csproj.AssemblyReference.cache
+D:\IS Audit DPL\dplapis\APIBaseClassLibrary\obj\Debug\netcoreapp2.1\APIBaseClassLibrary.GeneratedMSBuildEditorConfig.editorconfig
+D:\IS Audit DPL\dplapis\APIBaseClassLibrary\obj\Debug\netcoreapp2.1\APIBaseClassLibrary.AssemblyInfoInputs.cache
+D:\IS Audit DPL\dplapis\APIBaseClassLibrary\obj\Debug\netcoreapp2.1\APIBaseClassLibrary.AssemblyInfo.cs
+D:\IS Audit DPL\dplapis\APIBaseClassLibrary\obj\Debug\netcoreapp2.1\APIBaseClassLibrary.csproj.CoreCompileInputs.cache
+D:\IS Audit DPL\dplapis\APIBaseClassLibrary\obj\Debug\netcoreapp2.1\APIBaseC.E9A45CA6.Up2Date
+D:\IS Audit DPL\dplapis\APIBaseClassLibrary\obj\Debug\netcoreapp2.1\APIBaseClassLibrary.dll
+D:\IS Audit DPL\dplapis\APIBaseClassLibrary\obj\Debug\netcoreapp2.1\APIBaseClassLibrary.pdb
+D:\IS Audit DPL\dplapis\APIBaseClassLibrary\obj\Debug\netcoreapp2.1\APIBaseClassLibrary.genruntimeconfig.cache
+D:\IS Audit DPL -NEW\dplapis\APIBaseClassLibrary\bin\Debug\netcoreapp2.1\APIBaseClassLibrary.deps.json
+D:\IS Audit DPL -NEW\dplapis\APIBaseClassLibrary\bin\Debug\netcoreapp2.1\APIBaseClassLibrary.runtimeconfig.json
+D:\IS Audit DPL -NEW\dplapis\APIBaseClassLibrary\bin\Debug\netcoreapp2.1\APIBaseClassLibrary.runtimeconfig.dev.json
+D:\IS Audit DPL -NEW\dplapis\APIBaseClassLibrary\bin\Debug\netcoreapp2.1\APIBaseClassLibrary.dll
+D:\IS Audit DPL -NEW\dplapis\APIBaseClassLibrary\bin\Debug\netcoreapp2.1\APIBaseClassLibrary.pdb
+D:\IS Audit DPL -NEW\dplapis\APIBaseClassLibrary\bin\Debug\netcoreapp2.1\DataAccessLibrary.dll
+D:\IS Audit DPL -NEW\dplapis\APIBaseClassLibrary\bin\Debug\netcoreapp2.1\GlobalValues.dll
+D:\IS Audit DPL -NEW\dplapis\APIBaseClassLibrary\bin\Debug\netcoreapp2.1\DataAccessLibrary.pdb
+D:\IS Audit DPL -NEW\dplapis\APIBaseClassLibrary\bin\Debug\netcoreapp2.1\GlobalValues.pdb
+D:\IS Audit DPL -NEW\dplapis\APIBaseClassLibrary\obj\Debug\netcoreapp2.1\APIBaseClassLibrary.csproj.AssemblyReference.cache
+D:\IS Audit DPL -NEW\dplapis\APIBaseClassLibrary\obj\Debug\netcoreapp2.1\APIBaseClassLibrary.GeneratedMSBuildEditorConfig.editorconfig
+D:\IS Audit DPL -NEW\dplapis\APIBaseClassLibrary\obj\Debug\netcoreapp2.1\APIBaseClassLibrary.AssemblyInfoInputs.cache
+D:\IS Audit DPL -NEW\dplapis\APIBaseClassLibrary\obj\Debug\netcoreapp2.1\APIBaseClassLibrary.AssemblyInfo.cs
+D:\IS Audit DPL -NEW\dplapis\APIBaseClassLibrary\obj\Debug\netcoreapp2.1\APIBaseClassLibrary.csproj.CoreCompileInputs.cache
+D:\IS Audit DPL -NEW\dplapis\APIBaseClassLibrary\obj\Debug\netcoreapp2.1\APIBaseC.E9A45CA6.Up2Date
+D:\IS Audit DPL -NEW\dplapis\APIBaseClassLibrary\obj\Debug\netcoreapp2.1\APIBaseClassLibrary.dll
+D:\IS Audit DPL -NEW\dplapis\APIBaseClassLibrary\obj\Debug\netcoreapp2.1\APIBaseClassLibrary.pdb
+D:\IS Audit DPL -NEW\dplapis\APIBaseClassLibrary\obj\Debug\netcoreapp2.1\APIBaseClassLibrary.genruntimeconfig.cache

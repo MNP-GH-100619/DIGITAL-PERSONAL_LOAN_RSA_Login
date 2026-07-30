@@ -1,0 +1,92 @@
+C:\Users\100889\Source\Workspaces\Workspace\LMS\LMSPersonal-branch\GlobalValues\bin\Debug\netcoreapp2.1\GlobalValues.deps.json
+C:\Users\100889\Source\Workspaces\Workspace\LMS\LMSPersonal-branch\GlobalValues\bin\Debug\netcoreapp2.1\GlobalValues.dll
+C:\Users\100889\Source\Workspaces\Workspace\LMS\LMSPersonal-branch\GlobalValues\bin\Debug\netcoreapp2.1\GlobalValues.pdb
+C:\Users\100889\Source\Workspaces\Workspace\LMS\LMSPersonal-branch\GlobalValues\obj\Debug\netcoreapp2.1\GlobalValues.csprojAssemblyReference.cache
+C:\Users\100889\Source\Workspaces\Workspace\LMS\LMSPersonal-branch\GlobalValues\obj\Debug\netcoreapp2.1\GlobalValues.csproj.CoreCompileInputs.cache
+C:\Users\100889\Source\Workspaces\Workspace\LMS\LMSPersonal-branch\GlobalValues\obj\Debug\netcoreapp2.1\GlobalValues.AssemblyInfoInputs.cache
+C:\Users\100889\Source\Workspaces\Workspace\LMS\LMSPersonal-branch\GlobalValues\obj\Debug\netcoreapp2.1\GlobalValues.AssemblyInfo.cs
+C:\Users\100889\Source\Workspaces\Workspace\LMS\LMSPersonal-branch\GlobalValues\obj\Debug\netcoreapp2.1\GlobalValues.dll
+C:\Users\100889\Source\Workspaces\Workspace\LMS\LMSPersonal-branch\GlobalValues\obj\Debug\netcoreapp2.1\GlobalValues.pdb
+C:\Users\100889\Desktop\new Projects\LMSPersonal-branch\GlobalValues\bin\Debug\netcoreapp2.1\GlobalValues.deps.json
+C:\Users\100889\Desktop\new Projects\LMSPersonal-branch\GlobalValues\bin\Debug\netcoreapp2.1\GlobalValues.dll
+C:\Users\100889\Desktop\new Projects\LMSPersonal-branch\GlobalValues\bin\Debug\netcoreapp2.1\GlobalValues.pdb
+C:\Users\100889\Desktop\new Projects\LMSPersonal-branch\GlobalValues\obj\Debug\netcoreapp2.1\GlobalValues.csprojAssemblyReference.cache
+C:\Users\100889\Desktop\new Projects\LMSPersonal-branch\GlobalValues\obj\Debug\netcoreapp2.1\GlobalValues.csproj.CoreCompileInputs.cache
+C:\Users\100889\Desktop\new Projects\LMSPersonal-branch\GlobalValues\obj\Debug\netcoreapp2.1\GlobalValues.AssemblyInfoInputs.cache
+C:\Users\100889\Desktop\new Projects\LMSPersonal-branch\GlobalValues\obj\Debug\netcoreapp2.1\GlobalValues.AssemblyInfo.cs
+C:\Users\100889\Desktop\new Projects\LMSPersonal-branch\GlobalValues\obj\Debug\netcoreapp2.1\GlobalValues.dll
+C:\Users\100889\Desktop\new Projects\LMSPersonal-branch\GlobalValues\obj\Debug\netcoreapp2.1\GlobalValues.pdb
+C:\Users\100889\Desktop\New folder\LMSPersonal-branch\LMSPersonal-branch\GlobalValues\bin\Debug\netcoreapp2.1\GlobalValues.deps.json
+C:\Users\100889\Desktop\New folder\LMSPersonal-branch\LMSPersonal-branch\GlobalValues\bin\Debug\netcoreapp2.1\GlobalValues.dll
+C:\Users\100889\Desktop\New folder\LMSPersonal-branch\LMSPersonal-branch\GlobalValues\bin\Debug\netcoreapp2.1\GlobalValues.pdb
+C:\Users\100889\Desktop\New folder\LMSPersonal-branch\LMSPersonal-branch\GlobalValues\obj\Debug\netcoreapp2.1\GlobalValues.csproj.CoreCompileInputs.cache
+C:\Users\100889\Desktop\New folder\LMSPersonal-branch\LMSPersonal-branch\GlobalValues\obj\Debug\netcoreapp2.1\GlobalValues.AssemblyInfoInputs.cache
+C:\Users\100889\Desktop\New folder\LMSPersonal-branch\LMSPersonal-branch\GlobalValues\obj\Debug\netcoreapp2.1\GlobalValues.AssemblyInfo.cs
+C:\Users\100889\Desktop\New folder\LMSPersonal-branch\LMSPersonal-branch\GlobalValues\obj\Debug\netcoreapp2.1\GlobalValues.dll
+C:\Users\100889\Desktop\New folder\LMSPersonal-branch\LMSPersonal-branch\GlobalValues\obj\Debug\netcoreapp2.1\GlobalValues.pdb
+C:\Users\100889\Desktop\Personal loan Vapt\LMSPersonal-branch\LMSPersonal-branch\GlobalValues\bin\Debug\netcoreapp2.1\GlobalValues.deps.json
+C:\Users\100889\Desktop\Personal loan Vapt\LMSPersonal-branch\LMSPersonal-branch\GlobalValues\bin\Debug\netcoreapp2.1\GlobalValues.dll
+C:\Users\100889\Desktop\Personal loan Vapt\LMSPersonal-branch\LMSPersonal-branch\GlobalValues\bin\Debug\netcoreapp2.1\GlobalValues.pdb
+C:\Users\100889\Desktop\Personal loan Vapt\LMSPersonal-branch\LMSPersonal-branch\GlobalValues\obj\Debug\netcoreapp2.1\GlobalValues.csprojAssemblyReference.cache
+C:\Users\100889\Desktop\Personal loan Vapt\LMSPersonal-branch\LMSPersonal-branch\GlobalValues\obj\Debug\netcoreapp2.1\GlobalValues.csproj.CoreCompileInputs.cache
+C:\Users\100889\Desktop\Personal loan Vapt\LMSPersonal-branch\LMSPersonal-branch\GlobalValues\obj\Debug\netcoreapp2.1\GlobalValues.AssemblyInfoInputs.cache
+C:\Users\100889\Desktop\Personal loan Vapt\LMSPersonal-branch\LMSPersonal-branch\GlobalValues\obj\Debug\netcoreapp2.1\GlobalValues.AssemblyInfo.cs
+C:\Users\100889\Desktop\Personal loan Vapt\LMSPersonal-branch\LMSPersonal-branch\GlobalValues\obj\Debug\netcoreapp2.1\GlobalValues.dll
+C:\Users\100889\Desktop\Personal loan Vapt\LMSPersonal-branch\LMSPersonal-branch\GlobalValues\obj\Debug\netcoreapp2.1\GlobalValues.pdb
+C:\Users\101110\Desktop\Aug_Cibil_Rejection_Data\LMSPersonal-branch\LMSPersonal-branch\GlobalValues\bin\Debug\netcoreapp2.1\GlobalValues.deps.json
+C:\Users\101110\Desktop\Aug_Cibil_Rejection_Data\LMSPersonal-branch\LMSPersonal-branch\GlobalValues\bin\Debug\netcoreapp2.1\GlobalValues.dll
+C:\Users\101110\Desktop\Aug_Cibil_Rejection_Data\LMSPersonal-branch\LMSPersonal-branch\GlobalValues\bin\Debug\netcoreapp2.1\GlobalValues.pdb
+C:\Users\101110\Desktop\Aug_Cibil_Rejection_Data\LMSPersonal-branch\LMSPersonal-branch\GlobalValues\obj\Debug\netcoreapp2.1\GlobalValues.csprojAssemblyReference.cache
+C:\Users\101110\Desktop\Aug_Cibil_Rejection_Data\LMSPersonal-branch\LMSPersonal-branch\GlobalValues\obj\Debug\netcoreapp2.1\GlobalValues.csproj.CoreCompileInputs.cache
+C:\Users\101110\Desktop\Aug_Cibil_Rejection_Data\LMSPersonal-branch\LMSPersonal-branch\GlobalValues\obj\Debug\netcoreapp2.1\GlobalValues.AssemblyInfoInputs.cache
+C:\Users\101110\Desktop\Aug_Cibil_Rejection_Data\LMSPersonal-branch\LMSPersonal-branch\GlobalValues\obj\Debug\netcoreapp2.1\GlobalValues.AssemblyInfo.cs
+C:\Users\101110\Desktop\Aug_Cibil_Rejection_Data\LMSPersonal-branch\LMSPersonal-branch\GlobalValues\obj\Debug\netcoreapp2.1\GlobalValues.dll
+C:\Users\101110\Desktop\Aug_Cibil_Rejection_Data\LMSPersonal-branch\LMSPersonal-branch\GlobalValues\obj\Debug\netcoreapp2.1\GlobalValues.pdb
+D:\Finals\VAPT\dplapis\GlobalValues\bin\Debug\netcoreapp2.1\GlobalValues.deps.json
+D:\Finals\VAPT\dplapis\GlobalValues\bin\Debug\netcoreapp2.1\GlobalValues.dll
+D:\Finals\VAPT\dplapis\GlobalValues\bin\Debug\netcoreapp2.1\GlobalValues.pdb
+D:\Finals\VAPT\dplapis\GlobalValues\obj\Debug\netcoreapp2.1\GlobalValues.csprojAssemblyReference.cache
+D:\Finals\VAPT\dplapis\GlobalValues\obj\Debug\netcoreapp2.1\GlobalValues.csproj.CoreCompileInputs.cache
+D:\Finals\VAPT\dplapis\GlobalValues\obj\Debug\netcoreapp2.1\GlobalValues.AssemblyInfoInputs.cache
+D:\Finals\VAPT\dplapis\GlobalValues\obj\Debug\netcoreapp2.1\GlobalValues.AssemblyInfo.cs
+D:\Finals\VAPT\dplapis\GlobalValues\obj\Debug\netcoreapp2.1\GlobalValues.dll
+D:\Finals\VAPT\dplapis\GlobalValues\obj\Debug\netcoreapp2.1\GlobalValues.pdb
+D:\Procedure Backup\Customer Mergin\dplapis\GlobalValues\bin\Debug\netcoreapp2.1\GlobalValues.deps.json
+D:\Procedure Backup\Customer Mergin\dplapis\GlobalValues\bin\Debug\netcoreapp2.1\GlobalValues.runtimeconfig.json
+D:\Procedure Backup\Customer Mergin\dplapis\GlobalValues\bin\Debug\netcoreapp2.1\GlobalValues.runtimeconfig.dev.json
+D:\Procedure Backup\Customer Mergin\dplapis\GlobalValues\bin\Debug\netcoreapp2.1\GlobalValues.dll
+D:\Procedure Backup\Customer Mergin\dplapis\GlobalValues\bin\Debug\netcoreapp2.1\GlobalValues.pdb
+D:\Procedure Backup\Customer Mergin\dplapis\GlobalValues\obj\Debug\netcoreapp2.1\GlobalValues.csproj.AssemblyReference.cache
+D:\Procedure Backup\Customer Mergin\dplapis\GlobalValues\obj\Debug\netcoreapp2.1\GlobalValues.GeneratedMSBuildEditorConfig.editorconfig
+D:\Procedure Backup\Customer Mergin\dplapis\GlobalValues\obj\Debug\netcoreapp2.1\GlobalValues.AssemblyInfoInputs.cache
+D:\Procedure Backup\Customer Mergin\dplapis\GlobalValues\obj\Debug\netcoreapp2.1\GlobalValues.AssemblyInfo.cs
+D:\Procedure Backup\Customer Mergin\dplapis\GlobalValues\obj\Debug\netcoreapp2.1\GlobalValues.csproj.CoreCompileInputs.cache
+D:\Procedure Backup\Customer Mergin\dplapis\GlobalValues\obj\Debug\netcoreapp2.1\GlobalValues.dll
+D:\Procedure Backup\Customer Mergin\dplapis\GlobalValues\obj\Debug\netcoreapp2.1\GlobalValues.pdb
+D:\Procedure Backup\Customer Mergin\dplapis\GlobalValues\obj\Debug\netcoreapp2.1\GlobalValues.genruntimeconfig.cache
+D:\IS Audit DPL\dplapis\GlobalValues\bin\Debug\netcoreapp2.1\GlobalValues.deps.json
+D:\IS Audit DPL\dplapis\GlobalValues\bin\Debug\netcoreapp2.1\GlobalValues.runtimeconfig.json
+D:\IS Audit DPL\dplapis\GlobalValues\bin\Debug\netcoreapp2.1\GlobalValues.runtimeconfig.dev.json
+D:\IS Audit DPL\dplapis\GlobalValues\bin\Debug\netcoreapp2.1\GlobalValues.dll
+D:\IS Audit DPL\dplapis\GlobalValues\bin\Debug\netcoreapp2.1\GlobalValues.pdb
+D:\IS Audit DPL\dplapis\GlobalValues\obj\Debug\netcoreapp2.1\GlobalValues.csproj.AssemblyReference.cache
+D:\IS Audit DPL\dplapis\GlobalValues\obj\Debug\netcoreapp2.1\GlobalValues.GeneratedMSBuildEditorConfig.editorconfig
+D:\IS Audit DPL\dplapis\GlobalValues\obj\Debug\netcoreapp2.1\GlobalValues.AssemblyInfoInputs.cache
+D:\IS Audit DPL\dplapis\GlobalValues\obj\Debug\netcoreapp2.1\GlobalValues.AssemblyInfo.cs
+D:\IS Audit DPL\dplapis\GlobalValues\obj\Debug\netcoreapp2.1\GlobalValues.csproj.CoreCompileInputs.cache
+D:\IS Audit DPL\dplapis\GlobalValues\obj\Debug\netcoreapp2.1\GlobalValues.dll
+D:\IS Audit DPL\dplapis\GlobalValues\obj\Debug\netcoreapp2.1\GlobalValues.pdb
+D:\IS Audit DPL\dplapis\GlobalValues\obj\Debug\netcoreapp2.1\GlobalValues.genruntimeconfig.cache
+D:\IS Audit DPL -NEW\dplapis\GlobalValues\bin\Debug\netcoreapp2.1\GlobalValues.deps.json
+D:\IS Audit DPL -NEW\dplapis\GlobalValues\bin\Debug\netcoreapp2.1\GlobalValues.runtimeconfig.json
+D:\IS Audit DPL -NEW\dplapis\GlobalValues\bin\Debug\netcoreapp2.1\GlobalValues.runtimeconfig.dev.json
+D:\IS Audit DPL -NEW\dplapis\GlobalValues\bin\Debug\netcoreapp2.1\GlobalValues.dll
+D:\IS Audit DPL -NEW\dplapis\GlobalValues\bin\Debug\netcoreapp2.1\GlobalValues.pdb
+D:\IS Audit DPL -NEW\dplapis\GlobalValues\obj\Debug\netcoreapp2.1\GlobalValues.csproj.AssemblyReference.cache
+D:\IS Audit DPL -NEW\dplapis\GlobalValues\obj\Debug\netcoreapp2.1\GlobalValues.GeneratedMSBuildEditorConfig.editorconfig
+D:\IS Audit DPL -NEW\dplapis\GlobalValues\obj\Debug\netcoreapp2.1\GlobalValues.AssemblyInfoInputs.cache
+D:\IS Audit DPL -NEW\dplapis\GlobalValues\obj\Debug\netcoreapp2.1\GlobalValues.AssemblyInfo.cs
+D:\IS Audit DPL -NEW\dplapis\GlobalValues\obj\Debug\netcoreapp2.1\GlobalValues.csproj.CoreCompileInputs.cache
+D:\IS Audit DPL -NEW\dplapis\GlobalValues\obj\Debug\netcoreapp2.1\GlobalValues.dll
+D:\IS Audit DPL -NEW\dplapis\GlobalValues\obj\Debug\netcoreapp2.1\GlobalValues.pdb
+D:\IS Audit DPL -NEW\dplapis\GlobalValues\obj\Debug\netcoreapp2.1\GlobalValues.genruntimeconfig.cache

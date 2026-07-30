@@ -1,0 +1,37 @@
+﻿using LMSAPIGen.V1.Models.Request;
+using LMSAPIGen.V1.Models.Response;
+using LMSAPIGen.V1.Utilities;
+using Microsoft.AspNetCore.Mvc;
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Threading.Tasks;
+
+namespace LMSAPIGen.V1.Controllers
+{
+    [TokenValidator]
+    [Route("api/v1/ReportBulkDtls")]
+    [ApiController]
+    public class ReportBulkDtlsController : Controller
+    {
+        GeneralUtility generalUtility = new GeneralUtility();
+        AppConfiguration appConfiguration = new AppConfiguration();
+
+        [HttpPost("GetBulkReportDtls")]
+        public ActionResult<ReportBulkDtlsResponse> GetBulkReportDtls([FromBody]EncryptedRequest Request)
+        {
+            if (ModelState.IsValid)
+            {
+                string str = Request.inputdata;
+                string Uri = appConfiguration.BaseUrlGen + "v1/ReportBulkDtls/GetBulkReportDtls";
+                // ReportBulkDtlsResponse response = generalUtility.InvokePostHttpClient<ReportBulkDtlsResponse, ReportBulkDtlsRequest>(request, Uri);
+                EncryptedResponse response = generalUtility.InvokePostHttp(str, Uri);
+                return Ok(response);
+            }
+            else
+            {
+                return BadRequest(ModelState);
+            }
+        }
+    }
+}

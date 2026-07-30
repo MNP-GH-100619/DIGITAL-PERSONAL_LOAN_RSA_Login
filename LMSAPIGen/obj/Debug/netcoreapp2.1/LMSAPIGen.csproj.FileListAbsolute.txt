@@ -1,0 +1,201 @@
+C:\Users\100889\source\Workspaces\Workspace\LMS\LMSPersonal-branch\LMSAPIGen\bin\Debug\netcoreapp2.1\LMSAPIGen.deps.json
+C:\Users\100889\source\Workspaces\Workspace\LMS\LMSPersonal-branch\LMSAPIGen\bin\Debug\netcoreapp2.1\LMSAPIGen.runtimeconfig.json
+C:\Users\100889\source\Workspaces\Workspace\LMS\LMSPersonal-branch\LMSAPIGen\bin\Debug\netcoreapp2.1\LMSAPIGen.runtimeconfig.dev.json
+C:\Users\100889\source\Workspaces\Workspace\LMS\LMSPersonal-branch\LMSAPIGen\bin\Debug\netcoreapp2.1\LMSAPIGen.dll
+C:\Users\100889\source\Workspaces\Workspace\LMS\LMSPersonal-branch\LMSAPIGen\bin\Debug\netcoreapp2.1\LMSAPIGen.pdb
+C:\Users\100889\source\Workspaces\Workspace\LMS\LMSPersonal-branch\LMSAPIGen\bin\Debug\netcoreapp2.1\APIBaseClassLibrary.dll
+C:\Users\100889\source\Workspaces\Workspace\LMS\LMSPersonal-branch\LMSAPIGen\bin\Debug\netcoreapp2.1\DataAccessLibrary.dll
+C:\Users\100889\source\Workspaces\Workspace\LMS\LMSPersonal-branch\LMSAPIGen\bin\Debug\netcoreapp2.1\GlobalValues.dll
+C:\Users\100889\source\Workspaces\Workspace\LMS\LMSPersonal-branch\LMSAPIGen\bin\Debug\netcoreapp2.1\APIBaseClassLibrary.pdb
+C:\Users\100889\source\Workspaces\Workspace\LMS\LMSPersonal-branch\LMSAPIGen\bin\Debug\netcoreapp2.1\DataAccessLibrary.pdb
+C:\Users\100889\source\Workspaces\Workspace\LMS\LMSPersonal-branch\LMSAPIGen\bin\Debug\netcoreapp2.1\GlobalValues.pdb
+C:\Users\100889\source\Workspaces\Workspace\LMS\LMSPersonal-branch\LMSAPIGen\obj\Debug\netcoreapp2.1\LMSAPIGen.csprojAssemblyReference.cache
+C:\Users\100889\source\Workspaces\Workspace\LMS\LMSPersonal-branch\LMSAPIGen\obj\Debug\netcoreapp2.1\LMSAPIGen.csproj.CoreCompileInputs.cache
+C:\Users\100889\source\Workspaces\Workspace\LMS\LMSPersonal-branch\LMSAPIGen\obj\Debug\netcoreapp2.1\LMSAPIGen.RazorAssemblyInfo.cache
+C:\Users\100889\source\Workspaces\Workspace\LMS\LMSPersonal-branch\LMSAPIGen\obj\Debug\netcoreapp2.1\LMSAPIGen.RazorAssemblyInfo.cs
+C:\Users\100889\source\Workspaces\Workspace\LMS\LMSPersonal-branch\LMSAPIGen\obj\Debug\netcoreapp2.1\LMSAPIGen.AssemblyInfoInputs.cache
+C:\Users\100889\source\Workspaces\Workspace\LMS\LMSPersonal-branch\LMSAPIGen\obj\Debug\netcoreapp2.1\LMSAPIGen.AssemblyInfo.cs
+C:\Users\100889\source\Workspaces\Workspace\LMS\LMSPersonal-branch\LMSAPIGen\obj\Debug\netcoreapp2.1\LMSAPIGen.RazorTargetAssemblyInfo.cache
+C:\Users\100889\source\Workspaces\Workspace\LMS\LMSPersonal-branch\LMSAPIGen\obj\Debug\netcoreapp2.1\LMSAPIGen.csproj.CopyComplete
+C:\Users\100889\source\Workspaces\Workspace\LMS\LMSPersonal-branch\LMSAPIGen\obj\Debug\netcoreapp2.1\LMSAPIGen.dll
+C:\Users\100889\source\Workspaces\Workspace\LMS\LMSPersonal-branch\LMSAPIGen\obj\Debug\netcoreapp2.1\LMSAPIGen.pdb
+C:\Users\100889\Desktop\new Projects\LMSPersonal-branch\LMSAPIGen\obj\Debug\netcoreapp2.1\LMSAPIGen.csprojAssemblyReference.cache
+C:\Users\100889\Desktop\new Projects\LMSPersonal-branch\LMSAPIGen\obj\Debug\netcoreapp2.1\LMSAPIGen.csproj.CoreCompileInputs.cache
+C:\Users\100889\Desktop\new Projects\LMSPersonal-branch\LMSAPIGen\obj\Debug\netcoreapp2.1\LMSAPIGen.RazorAssemblyInfo.cache
+C:\Users\100889\Desktop\new Projects\LMSPersonal-branch\LMSAPIGen\obj\Debug\netcoreapp2.1\LMSAPIGen.RazorAssemblyInfo.cs
+C:\Users\100889\Desktop\new Projects\LMSPersonal-branch\LMSAPIGen\obj\Debug\netcoreapp2.1\LMSAPIGen.AssemblyInfoInputs.cache
+C:\Users\100889\Desktop\new Projects\LMSPersonal-branch\LMSAPIGen\obj\Debug\netcoreapp2.1\LMSAPIGen.AssemblyInfo.cs
+C:\Users\100889\Desktop\new Projects\LMSPersonal-branch\LMSAPIGen\obj\Debug\netcoreapp2.1\LMSAPIGen.dll
+C:\Users\100889\Desktop\new Projects\LMSPersonal-branch\LMSAPIGen\obj\Debug\netcoreapp2.1\LMSAPIGen.pdb
+C:\Users\100889\Desktop\new Projects\LMSPersonal-branch\LMSAPIGen\bin\Debug\netcoreapp2.1\LMSAPIGen.deps.json
+C:\Users\100889\Desktop\new Projects\LMSPersonal-branch\LMSAPIGen\bin\Debug\netcoreapp2.1\LMSAPIGen.runtimeconfig.json
+C:\Users\100889\Desktop\new Projects\LMSPersonal-branch\LMSAPIGen\bin\Debug\netcoreapp2.1\LMSAPIGen.runtimeconfig.dev.json
+C:\Users\100889\Desktop\new Projects\LMSPersonal-branch\LMSAPIGen\bin\Debug\netcoreapp2.1\LMSAPIGen.dll
+C:\Users\100889\Desktop\new Projects\LMSPersonal-branch\LMSAPIGen\bin\Debug\netcoreapp2.1\LMSAPIGen.pdb
+C:\Users\100889\Desktop\new Projects\LMSPersonal-branch\LMSAPIGen\bin\Debug\netcoreapp2.1\APIBaseClassLibrary.dll
+C:\Users\100889\Desktop\new Projects\LMSPersonal-branch\LMSAPIGen\bin\Debug\netcoreapp2.1\DataAccessLibrary.dll
+C:\Users\100889\Desktop\new Projects\LMSPersonal-branch\LMSAPIGen\bin\Debug\netcoreapp2.1\GlobalValues.dll
+C:\Users\100889\Desktop\new Projects\LMSPersonal-branch\LMSAPIGen\bin\Debug\netcoreapp2.1\APIBaseClassLibrary.pdb
+C:\Users\100889\Desktop\new Projects\LMSPersonal-branch\LMSAPIGen\bin\Debug\netcoreapp2.1\DataAccessLibrary.pdb
+C:\Users\100889\Desktop\new Projects\LMSPersonal-branch\LMSAPIGen\bin\Debug\netcoreapp2.1\GlobalValues.pdb
+C:\Users\100889\Desktop\new Projects\LMSPersonal-branch\LMSAPIGen\obj\Debug\netcoreapp2.1\LMSAPIGen.RazorTargetAssemblyInfo.cache
+C:\Users\100889\Desktop\new Projects\LMSPersonal-branch\LMSAPIGen\obj\Debug\netcoreapp2.1\LMSAPIGen.csproj.CopyComplete
+C:\Users\100889\Desktop\New folder\LMSPersonal-branch\LMSPersonal-branch\LMSAPIGen\bin\Debug\netcoreapp2.1\LMSAPIGen.deps.json
+C:\Users\100889\Desktop\New folder\LMSPersonal-branch\LMSPersonal-branch\LMSAPIGen\bin\Debug\netcoreapp2.1\LMSAPIGen.runtimeconfig.json
+C:\Users\100889\Desktop\New folder\LMSPersonal-branch\LMSPersonal-branch\LMSAPIGen\bin\Debug\netcoreapp2.1\LMSAPIGen.runtimeconfig.dev.json
+C:\Users\100889\Desktop\New folder\LMSPersonal-branch\LMSPersonal-branch\LMSAPIGen\bin\Debug\netcoreapp2.1\LMSAPIGen.dll
+C:\Users\100889\Desktop\New folder\LMSPersonal-branch\LMSPersonal-branch\LMSAPIGen\bin\Debug\netcoreapp2.1\LMSAPIGen.pdb
+C:\Users\100889\Desktop\New folder\LMSPersonal-branch\LMSPersonal-branch\LMSAPIGen\bin\Debug\netcoreapp2.1\APIBaseClassLibrary.dll
+C:\Users\100889\Desktop\New folder\LMSPersonal-branch\LMSPersonal-branch\LMSAPIGen\bin\Debug\netcoreapp2.1\DataAccessLibrary.dll
+C:\Users\100889\Desktop\New folder\LMSPersonal-branch\LMSPersonal-branch\LMSAPIGen\bin\Debug\netcoreapp2.1\GlobalValues.dll
+C:\Users\100889\Desktop\New folder\LMSPersonal-branch\LMSPersonal-branch\LMSAPIGen\bin\Debug\netcoreapp2.1\APIBaseClassLibrary.pdb
+C:\Users\100889\Desktop\New folder\LMSPersonal-branch\LMSPersonal-branch\LMSAPIGen\bin\Debug\netcoreapp2.1\DataAccessLibrary.pdb
+C:\Users\100889\Desktop\New folder\LMSPersonal-branch\LMSPersonal-branch\LMSAPIGen\bin\Debug\netcoreapp2.1\GlobalValues.pdb
+C:\Users\100889\Desktop\New folder\LMSPersonal-branch\LMSPersonal-branch\LMSAPIGen\obj\Debug\netcoreapp2.1\LMSAPIGen.csprojAssemblyReference.cache
+C:\Users\100889\Desktop\New folder\LMSPersonal-branch\LMSPersonal-branch\LMSAPIGen\obj\Debug\netcoreapp2.1\LMSAPIGen.csproj.CoreCompileInputs.cache
+C:\Users\100889\Desktop\New folder\LMSPersonal-branch\LMSPersonal-branch\LMSAPIGen\obj\Debug\netcoreapp2.1\LMSAPIGen.RazorAssemblyInfo.cache
+C:\Users\100889\Desktop\New folder\LMSPersonal-branch\LMSPersonal-branch\LMSAPIGen\obj\Debug\netcoreapp2.1\LMSAPIGen.RazorAssemblyInfo.cs
+C:\Users\100889\Desktop\New folder\LMSPersonal-branch\LMSPersonal-branch\LMSAPIGen\obj\Debug\netcoreapp2.1\LMSAPIGen.AssemblyInfoInputs.cache
+C:\Users\100889\Desktop\New folder\LMSPersonal-branch\LMSPersonal-branch\LMSAPIGen\obj\Debug\netcoreapp2.1\LMSAPIGen.AssemblyInfo.cs
+C:\Users\100889\Desktop\New folder\LMSPersonal-branch\LMSPersonal-branch\LMSAPIGen\obj\Debug\netcoreapp2.1\LMSAPIGen.RazorTargetAssemblyInfo.cache
+C:\Users\100889\Desktop\New folder\LMSPersonal-branch\LMSPersonal-branch\LMSAPIGen\obj\Debug\netcoreapp2.1\LMSAPIGen.csproj.CopyComplete
+C:\Users\100889\Desktop\New folder\LMSPersonal-branch\LMSPersonal-branch\LMSAPIGen\obj\Debug\netcoreapp2.1\LMSAPIGen.dll
+C:\Users\100889\Desktop\New folder\LMSPersonal-branch\LMSPersonal-branch\LMSAPIGen\obj\Debug\netcoreapp2.1\LMSAPIGen.pdb
+C:\Users\100889\Desktop\Personal loan Vapt\LMSPersonal-branch\LMSPersonal-branch\LMSAPIGen\bin\Debug\netcoreapp2.1\LMSAPIGen.deps.json
+C:\Users\100889\Desktop\Personal loan Vapt\LMSPersonal-branch\LMSPersonal-branch\LMSAPIGen\bin\Debug\netcoreapp2.1\LMSAPIGen.runtimeconfig.json
+C:\Users\100889\Desktop\Personal loan Vapt\LMSPersonal-branch\LMSPersonal-branch\LMSAPIGen\bin\Debug\netcoreapp2.1\LMSAPIGen.runtimeconfig.dev.json
+C:\Users\100889\Desktop\Personal loan Vapt\LMSPersonal-branch\LMSPersonal-branch\LMSAPIGen\bin\Debug\netcoreapp2.1\LMSAPIGen.dll
+C:\Users\100889\Desktop\Personal loan Vapt\LMSPersonal-branch\LMSPersonal-branch\LMSAPIGen\bin\Debug\netcoreapp2.1\LMSAPIGen.pdb
+C:\Users\100889\Desktop\Personal loan Vapt\LMSPersonal-branch\LMSPersonal-branch\LMSAPIGen\bin\Debug\netcoreapp2.1\APIBaseClassLibrary.dll
+C:\Users\100889\Desktop\Personal loan Vapt\LMSPersonal-branch\LMSPersonal-branch\LMSAPIGen\bin\Debug\netcoreapp2.1\DataAccessLibrary.dll
+C:\Users\100889\Desktop\Personal loan Vapt\LMSPersonal-branch\LMSPersonal-branch\LMSAPIGen\bin\Debug\netcoreapp2.1\GlobalValues.dll
+C:\Users\100889\Desktop\Personal loan Vapt\LMSPersonal-branch\LMSPersonal-branch\LMSAPIGen\bin\Debug\netcoreapp2.1\APIBaseClassLibrary.pdb
+C:\Users\100889\Desktop\Personal loan Vapt\LMSPersonal-branch\LMSPersonal-branch\LMSAPIGen\bin\Debug\netcoreapp2.1\DataAccessLibrary.pdb
+C:\Users\100889\Desktop\Personal loan Vapt\LMSPersonal-branch\LMSPersonal-branch\LMSAPIGen\bin\Debug\netcoreapp2.1\GlobalValues.pdb
+C:\Users\100889\Desktop\Personal loan Vapt\LMSPersonal-branch\LMSPersonal-branch\LMSAPIGen\obj\Debug\netcoreapp2.1\LMSAPIGen.csprojAssemblyReference.cache
+C:\Users\100889\Desktop\Personal loan Vapt\LMSPersonal-branch\LMSPersonal-branch\LMSAPIGen\obj\Debug\netcoreapp2.1\LMSAPIGen.csproj.CoreCompileInputs.cache
+C:\Users\100889\Desktop\Personal loan Vapt\LMSPersonal-branch\LMSPersonal-branch\LMSAPIGen\obj\Debug\netcoreapp2.1\LMSAPIGen.RazorAssemblyInfo.cache
+C:\Users\100889\Desktop\Personal loan Vapt\LMSPersonal-branch\LMSPersonal-branch\LMSAPIGen\obj\Debug\netcoreapp2.1\LMSAPIGen.RazorAssemblyInfo.cs
+C:\Users\100889\Desktop\Personal loan Vapt\LMSPersonal-branch\LMSPersonal-branch\LMSAPIGen\obj\Debug\netcoreapp2.1\LMSAPIGen.AssemblyInfoInputs.cache
+C:\Users\100889\Desktop\Personal loan Vapt\LMSPersonal-branch\LMSPersonal-branch\LMSAPIGen\obj\Debug\netcoreapp2.1\LMSAPIGen.AssemblyInfo.cs
+C:\Users\100889\Desktop\Personal loan Vapt\LMSPersonal-branch\LMSPersonal-branch\LMSAPIGen\obj\Debug\netcoreapp2.1\LMSAPIGen.RazorTargetAssemblyInfo.cache
+C:\Users\100889\Desktop\Personal loan Vapt\LMSPersonal-branch\LMSPersonal-branch\LMSAPIGen\obj\Debug\netcoreapp2.1\LMSAPIGen.csproj.CopyComplete
+C:\Users\100889\Desktop\Personal loan Vapt\LMSPersonal-branch\LMSPersonal-branch\LMSAPIGen\obj\Debug\netcoreapp2.1\LMSAPIGen.dll
+C:\Users\100889\Desktop\Personal loan Vapt\LMSPersonal-branch\LMSPersonal-branch\LMSAPIGen\obj\Debug\netcoreapp2.1\LMSAPIGen.pdb
+C:\Users\101110\Desktop\Aug_Cibil_Rejection_Data\LMSPersonal-branch\LMSPersonal-branch\LMSAPIGen\bin\Debug\netcoreapp2.1\LMSAPIGen.deps.json
+C:\Users\101110\Desktop\Aug_Cibil_Rejection_Data\LMSPersonal-branch\LMSPersonal-branch\LMSAPIGen\bin\Debug\netcoreapp2.1\LMSAPIGen.runtimeconfig.json
+C:\Users\101110\Desktop\Aug_Cibil_Rejection_Data\LMSPersonal-branch\LMSPersonal-branch\LMSAPIGen\bin\Debug\netcoreapp2.1\LMSAPIGen.runtimeconfig.dev.json
+C:\Users\101110\Desktop\Aug_Cibil_Rejection_Data\LMSPersonal-branch\LMSPersonal-branch\LMSAPIGen\bin\Debug\netcoreapp2.1\LMSAPIGen.dll
+C:\Users\101110\Desktop\Aug_Cibil_Rejection_Data\LMSPersonal-branch\LMSPersonal-branch\LMSAPIGen\bin\Debug\netcoreapp2.1\LMSAPIGen.pdb
+C:\Users\101110\Desktop\Aug_Cibil_Rejection_Data\LMSPersonal-branch\LMSPersonal-branch\LMSAPIGen\bin\Debug\netcoreapp2.1\APIBaseClassLibrary.dll
+C:\Users\101110\Desktop\Aug_Cibil_Rejection_Data\LMSPersonal-branch\LMSPersonal-branch\LMSAPIGen\bin\Debug\netcoreapp2.1\DataAccessLibrary.dll
+C:\Users\101110\Desktop\Aug_Cibil_Rejection_Data\LMSPersonal-branch\LMSPersonal-branch\LMSAPIGen\bin\Debug\netcoreapp2.1\GlobalValues.dll
+C:\Users\101110\Desktop\Aug_Cibil_Rejection_Data\LMSPersonal-branch\LMSPersonal-branch\LMSAPIGen\bin\Debug\netcoreapp2.1\APIBaseClassLibrary.pdb
+C:\Users\101110\Desktop\Aug_Cibil_Rejection_Data\LMSPersonal-branch\LMSPersonal-branch\LMSAPIGen\bin\Debug\netcoreapp2.1\DataAccessLibrary.pdb
+C:\Users\101110\Desktop\Aug_Cibil_Rejection_Data\LMSPersonal-branch\LMSPersonal-branch\LMSAPIGen\bin\Debug\netcoreapp2.1\GlobalValues.pdb
+C:\Users\101110\Desktop\Aug_Cibil_Rejection_Data\LMSPersonal-branch\LMSPersonal-branch\LMSAPIGen\obj\Debug\netcoreapp2.1\LMSAPIGen.csprojAssemblyReference.cache
+C:\Users\101110\Desktop\Aug_Cibil_Rejection_Data\LMSPersonal-branch\LMSPersonal-branch\LMSAPIGen\obj\Debug\netcoreapp2.1\LMSAPIGen.csproj.CoreCompileInputs.cache
+C:\Users\101110\Desktop\Aug_Cibil_Rejection_Data\LMSPersonal-branch\LMSPersonal-branch\LMSAPIGen\obj\Debug\netcoreapp2.1\LMSAPIGen.RazorAssemblyInfo.cache
+C:\Users\101110\Desktop\Aug_Cibil_Rejection_Data\LMSPersonal-branch\LMSPersonal-branch\LMSAPIGen\obj\Debug\netcoreapp2.1\LMSAPIGen.RazorAssemblyInfo.cs
+C:\Users\101110\Desktop\Aug_Cibil_Rejection_Data\LMSPersonal-branch\LMSPersonal-branch\LMSAPIGen\obj\Debug\netcoreapp2.1\LMSAPIGen.AssemblyInfoInputs.cache
+C:\Users\101110\Desktop\Aug_Cibil_Rejection_Data\LMSPersonal-branch\LMSPersonal-branch\LMSAPIGen\obj\Debug\netcoreapp2.1\LMSAPIGen.AssemblyInfo.cs
+C:\Users\101110\Desktop\Aug_Cibil_Rejection_Data\LMSPersonal-branch\LMSPersonal-branch\LMSAPIGen\obj\Debug\netcoreapp2.1\LMSAPIGen.RazorTargetAssemblyInfo.cache
+C:\Users\101110\Desktop\Aug_Cibil_Rejection_Data\LMSPersonal-branch\LMSPersonal-branch\LMSAPIGen\obj\Debug\netcoreapp2.1\LMSAPIGen.csproj.CopyComplete
+C:\Users\101110\Desktop\Aug_Cibil_Rejection_Data\LMSPersonal-branch\LMSPersonal-branch\LMSAPIGen\obj\Debug\netcoreapp2.1\LMSAPIGen.dll
+C:\Users\101110\Desktop\Aug_Cibil_Rejection_Data\LMSPersonal-branch\LMSPersonal-branch\LMSAPIGen\obj\Debug\netcoreapp2.1\LMSAPIGen.pdb
+D:\Finals\VAPT\dplapis\LMSAPIGen\obj\Debug\netcoreapp2.1\LMSAPIGen.csprojAssemblyReference.cache
+D:\Finals\VAPT\dplapis\LMSAPIGen\obj\Debug\netcoreapp2.1\LMSAPIGen.csproj.CoreCompileInputs.cache
+D:\Finals\VAPT\dplapis\LMSAPIGen\obj\Debug\netcoreapp2.1\LMSAPIGen.RazorAssemblyInfo.cache
+D:\Finals\VAPT\dplapis\LMSAPIGen\obj\Debug\netcoreapp2.1\LMSAPIGen.RazorAssemblyInfo.cs
+D:\Finals\VAPT\dplapis\LMSAPIGen\obj\Debug\netcoreapp2.1\LMSAPIGen.AssemblyInfoInputs.cache
+D:\Finals\VAPT\dplapis\LMSAPIGen\obj\Debug\netcoreapp2.1\LMSAPIGen.AssemblyInfo.cs
+D:\Finals\VAPT\dplapis\LMSAPIGen\bin\Debug\netcoreapp2.1\LMSAPIGen.deps.json
+D:\Finals\VAPT\dplapis\LMSAPIGen\bin\Debug\netcoreapp2.1\LMSAPIGen.runtimeconfig.json
+D:\Finals\VAPT\dplapis\LMSAPIGen\bin\Debug\netcoreapp2.1\LMSAPIGen.runtimeconfig.dev.json
+D:\Finals\VAPT\dplapis\LMSAPIGen\bin\Debug\netcoreapp2.1\LMSAPIGen.dll
+D:\Finals\VAPT\dplapis\LMSAPIGen\bin\Debug\netcoreapp2.1\LMSAPIGen.pdb
+D:\Finals\VAPT\dplapis\LMSAPIGen\bin\Debug\netcoreapp2.1\APIBaseClassLibrary.dll
+D:\Finals\VAPT\dplapis\LMSAPIGen\bin\Debug\netcoreapp2.1\DataAccessLibrary.dll
+D:\Finals\VAPT\dplapis\LMSAPIGen\bin\Debug\netcoreapp2.1\GlobalValues.dll
+D:\Finals\VAPT\dplapis\LMSAPIGen\bin\Debug\netcoreapp2.1\APIBaseClassLibrary.pdb
+D:\Finals\VAPT\dplapis\LMSAPIGen\bin\Debug\netcoreapp2.1\DataAccessLibrary.pdb
+D:\Finals\VAPT\dplapis\LMSAPIGen\bin\Debug\netcoreapp2.1\GlobalValues.pdb
+D:\Finals\VAPT\dplapis\LMSAPIGen\obj\Debug\netcoreapp2.1\LMSAPIGen.RazorTargetAssemblyInfo.cache
+D:\Finals\VAPT\dplapis\LMSAPIGen\obj\Debug\netcoreapp2.1\LMSAPIGen.csproj.CopyComplete
+D:\Finals\VAPT\dplapis\LMSAPIGen\obj\Debug\netcoreapp2.1\LMSAPIGen.dll
+D:\Finals\VAPT\dplapis\LMSAPIGen\obj\Debug\netcoreapp2.1\LMSAPIGen.pdb
+D:\Procedure Backup\Customer Mergin\dplapis\LMSAPIGen\obj\Debug\netcoreapp2.1\LMSAPIGen.csproj.AssemblyReference.cache
+D:\Procedure Backup\Customer Mergin\dplapis\LMSAPIGen\obj\Debug\netcoreapp2.1\LMSAPIGen.GeneratedMSBuildEditorConfig.editorconfig
+D:\Procedure Backup\Customer Mergin\dplapis\LMSAPIGen\obj\Debug\netcoreapp2.1\LMSAPIGen.AssemblyInfoInputs.cache
+D:\Procedure Backup\Customer Mergin\dplapis\LMSAPIGen\obj\Debug\netcoreapp2.1\LMSAPIGen.AssemblyInfo.cs
+D:\Procedure Backup\Customer Mergin\dplapis\LMSAPIGen\obj\Debug\netcoreapp2.1\LMSAPIGen.csproj.CoreCompileInputs.cache
+D:\Procedure Backup\Customer Mergin\dplapis\LMSAPIGen\obj\Debug\netcoreapp2.1\LMSAPIGen.RazorAssemblyInfo.cache
+D:\Procedure Backup\Customer Mergin\dplapis\LMSAPIGen\obj\Debug\netcoreapp2.1\LMSAPIGen.RazorAssemblyInfo.cs
+D:\Procedure Backup\Customer Mergin\dplapis\LMSAPIGen\bin\Debug\netcoreapp2.1\appsettings.Development.json
+D:\Procedure Backup\Customer Mergin\dplapis\LMSAPIGen\bin\Debug\netcoreapp2.1\appsettings.json
+D:\Procedure Backup\Customer Mergin\dplapis\LMSAPIGen\bin\Debug\netcoreapp2.1\LMSAPIGen.deps.json
+D:\Procedure Backup\Customer Mergin\dplapis\LMSAPIGen\bin\Debug\netcoreapp2.1\LMSAPIGen.runtimeconfig.json
+D:\Procedure Backup\Customer Mergin\dplapis\LMSAPIGen\bin\Debug\netcoreapp2.1\LMSAPIGen.runtimeconfig.dev.json
+D:\Procedure Backup\Customer Mergin\dplapis\LMSAPIGen\bin\Debug\netcoreapp2.1\LMSAPIGen.dll
+D:\Procedure Backup\Customer Mergin\dplapis\LMSAPIGen\bin\Debug\netcoreapp2.1\LMSAPIGen.pdb
+D:\Procedure Backup\Customer Mergin\dplapis\LMSAPIGen\bin\Debug\netcoreapp2.1\APIBaseClassLibrary.dll
+D:\Procedure Backup\Customer Mergin\dplapis\LMSAPIGen\bin\Debug\netcoreapp2.1\DataAccessLibrary.dll
+D:\Procedure Backup\Customer Mergin\dplapis\LMSAPIGen\bin\Debug\netcoreapp2.1\GlobalValues.dll
+D:\Procedure Backup\Customer Mergin\dplapis\LMSAPIGen\bin\Debug\netcoreapp2.1\APIBaseClassLibrary.pdb
+D:\Procedure Backup\Customer Mergin\dplapis\LMSAPIGen\bin\Debug\netcoreapp2.1\DataAccessLibrary.pdb
+D:\Procedure Backup\Customer Mergin\dplapis\LMSAPIGen\bin\Debug\netcoreapp2.1\GlobalValues.pdb
+D:\Procedure Backup\Customer Mergin\dplapis\LMSAPIGen\obj\Debug\netcoreapp2.1\LMSAPIGen.RazorTargetAssemblyInfo.cache
+D:\Procedure Backup\Customer Mergin\dplapis\LMSAPIGen\obj\Debug\netcoreapp2.1\LMSAPIGen.csproj.Up2Date
+D:\Procedure Backup\Customer Mergin\dplapis\LMSAPIGen\obj\Debug\netcoreapp2.1\LMSAPIGen.dll
+D:\Procedure Backup\Customer Mergin\dplapis\LMSAPIGen\obj\Debug\netcoreapp2.1\LMSAPIGen.pdb
+D:\Procedure Backup\Customer Mergin\dplapis\LMSAPIGen\obj\Debug\netcoreapp2.1\LMSAPIGen.genruntimeconfig.cache
+D:\IS Audit DPL\dplapis\LMSAPIGen\bin\Debug\netcoreapp2.1\appsettings.Development.json
+D:\IS Audit DPL\dplapis\LMSAPIGen\bin\Debug\netcoreapp2.1\appsettings.json
+D:\IS Audit DPL\dplapis\LMSAPIGen\bin\Debug\netcoreapp2.1\LMSAPIGen.deps.json
+D:\IS Audit DPL\dplapis\LMSAPIGen\bin\Debug\netcoreapp2.1\LMSAPIGen.runtimeconfig.json
+D:\IS Audit DPL\dplapis\LMSAPIGen\bin\Debug\netcoreapp2.1\LMSAPIGen.runtimeconfig.dev.json
+D:\IS Audit DPL\dplapis\LMSAPIGen\bin\Debug\netcoreapp2.1\LMSAPIGen.dll
+D:\IS Audit DPL\dplapis\LMSAPIGen\bin\Debug\netcoreapp2.1\LMSAPIGen.pdb
+D:\IS Audit DPL\dplapis\LMSAPIGen\bin\Debug\netcoreapp2.1\APIBaseClassLibrary.dll
+D:\IS Audit DPL\dplapis\LMSAPIGen\bin\Debug\netcoreapp2.1\DataAccessLibrary.dll
+D:\IS Audit DPL\dplapis\LMSAPIGen\bin\Debug\netcoreapp2.1\GlobalValues.dll
+D:\IS Audit DPL\dplapis\LMSAPIGen\bin\Debug\netcoreapp2.1\APIBaseClassLibrary.pdb
+D:\IS Audit DPL\dplapis\LMSAPIGen\bin\Debug\netcoreapp2.1\DataAccessLibrary.pdb
+D:\IS Audit DPL\dplapis\LMSAPIGen\bin\Debug\netcoreapp2.1\GlobalValues.pdb
+D:\IS Audit DPL\dplapis\LMSAPIGen\obj\Debug\netcoreapp2.1\LMSAPIGen.csproj.AssemblyReference.cache
+D:\IS Audit DPL\dplapis\LMSAPIGen\obj\Debug\netcoreapp2.1\LMSAPIGen.GeneratedMSBuildEditorConfig.editorconfig
+D:\IS Audit DPL\dplapis\LMSAPIGen\obj\Debug\netcoreapp2.1\LMSAPIGen.AssemblyInfoInputs.cache
+D:\IS Audit DPL\dplapis\LMSAPIGen\obj\Debug\netcoreapp2.1\LMSAPIGen.AssemblyInfo.cs
+D:\IS Audit DPL\dplapis\LMSAPIGen\obj\Debug\netcoreapp2.1\LMSAPIGen.csproj.CoreCompileInputs.cache
+D:\IS Audit DPL\dplapis\LMSAPIGen\obj\Debug\netcoreapp2.1\LMSAPIGen.RazorAssemblyInfo.cache
+D:\IS Audit DPL\dplapis\LMSAPIGen\obj\Debug\netcoreapp2.1\LMSAPIGen.RazorAssemblyInfo.cs
+D:\IS Audit DPL\dplapis\LMSAPIGen\obj\Debug\netcoreapp2.1\LMSAPIGen.RazorTargetAssemblyInfo.cache
+D:\IS Audit DPL\dplapis\LMSAPIGen\obj\Debug\netcoreapp2.1\LMSAPIGen.csproj.Up2Date
+D:\IS Audit DPL\dplapis\LMSAPIGen\obj\Debug\netcoreapp2.1\LMSAPIGen.dll
+D:\IS Audit DPL\dplapis\LMSAPIGen\obj\Debug\netcoreapp2.1\LMSAPIGen.pdb
+D:\IS Audit DPL\dplapis\LMSAPIGen\obj\Debug\netcoreapp2.1\LMSAPIGen.genruntimeconfig.cache
+D:\IS Audit DPL -NEW\dplapis\LMSAPIGen\obj\Debug\netcoreapp2.1\LMSAPIGen.csproj.AssemblyReference.cache
+D:\IS Audit DPL -NEW\dplapis\LMSAPIGen\obj\Debug\netcoreapp2.1\LMSAPIGen.GeneratedMSBuildEditorConfig.editorconfig
+D:\IS Audit DPL -NEW\dplapis\LMSAPIGen\obj\Debug\netcoreapp2.1\LMSAPIGen.AssemblyInfoInputs.cache
+D:\IS Audit DPL -NEW\dplapis\LMSAPIGen\obj\Debug\netcoreapp2.1\LMSAPIGen.AssemblyInfo.cs
+D:\IS Audit DPL -NEW\dplapis\LMSAPIGen\obj\Debug\netcoreapp2.1\LMSAPIGen.csproj.CoreCompileInputs.cache
+D:\IS Audit DPL -NEW\dplapis\LMSAPIGen\obj\Debug\netcoreapp2.1\LMSAPIGen.RazorAssemblyInfo.cache
+D:\IS Audit DPL -NEW\dplapis\LMSAPIGen\obj\Debug\netcoreapp2.1\LMSAPIGen.RazorAssemblyInfo.cs
+D:\IS Audit DPL -NEW\dplapis\LMSAPIGen\bin\Debug\netcoreapp2.1\appsettings.Development.json
+D:\IS Audit DPL -NEW\dplapis\LMSAPIGen\bin\Debug\netcoreapp2.1\appsettings.json
+D:\IS Audit DPL -NEW\dplapis\LMSAPIGen\bin\Debug\netcoreapp2.1\LMSAPIGen.deps.json
+D:\IS Audit DPL -NEW\dplapis\LMSAPIGen\bin\Debug\netcoreapp2.1\LMSAPIGen.runtimeconfig.json
+D:\IS Audit DPL -NEW\dplapis\LMSAPIGen\bin\Debug\netcoreapp2.1\LMSAPIGen.runtimeconfig.dev.json
+D:\IS Audit DPL -NEW\dplapis\LMSAPIGen\bin\Debug\netcoreapp2.1\LMSAPIGen.dll
+D:\IS Audit DPL -NEW\dplapis\LMSAPIGen\bin\Debug\netcoreapp2.1\LMSAPIGen.pdb
+D:\IS Audit DPL -NEW\dplapis\LMSAPIGen\bin\Debug\netcoreapp2.1\APIBaseClassLibrary.dll
+D:\IS Audit DPL -NEW\dplapis\LMSAPIGen\bin\Debug\netcoreapp2.1\DataAccessLibrary.dll
+D:\IS Audit DPL -NEW\dplapis\LMSAPIGen\bin\Debug\netcoreapp2.1\GlobalValues.dll
+D:\IS Audit DPL -NEW\dplapis\LMSAPIGen\bin\Debug\netcoreapp2.1\APIBaseClassLibrary.pdb
+D:\IS Audit DPL -NEW\dplapis\LMSAPIGen\bin\Debug\netcoreapp2.1\DataAccessLibrary.pdb
+D:\IS Audit DPL -NEW\dplapis\LMSAPIGen\bin\Debug\netcoreapp2.1\GlobalValues.pdb
+D:\IS Audit DPL -NEW\dplapis\LMSAPIGen\obj\Debug\netcoreapp2.1\LMSAPIGen.RazorTargetAssemblyInfo.cache
+D:\IS Audit DPL -NEW\dplapis\LMSAPIGen\obj\Debug\netcoreapp2.1\LMSAPIGen.csproj.Up2Date
+D:\IS Audit DPL -NEW\dplapis\LMSAPIGen\obj\Debug\netcoreapp2.1\LMSAPIGen.dll
+D:\IS Audit DPL -NEW\dplapis\LMSAPIGen\obj\Debug\netcoreapp2.1\LMSAPIGen.pdb
+D:\IS Audit DPL -NEW\dplapis\LMSAPIGen\obj\Debug\netcoreapp2.1\LMSAPIGen.genruntimeconfig.cache

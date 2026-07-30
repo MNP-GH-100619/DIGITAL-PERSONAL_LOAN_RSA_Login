@@ -1,0 +1,93 @@
+C:\Users\100889\Source\Workspaces\Workspace\LMS\LMSPersonal-branch\DataAccessLibrary\bin\Debug\netcoreapp2.1\DataAccessLibrary.deps.json
+C:\Users\100889\Source\Workspaces\Workspace\LMS\LMSPersonal-branch\DataAccessLibrary\bin\Debug\netcoreapp2.1\DataAccessLibrary.dll
+C:\Users\100889\Source\Workspaces\Workspace\LMS\LMSPersonal-branch\DataAccessLibrary\bin\Debug\netcoreapp2.1\DataAccessLibrary.pdb
+C:\Users\100889\Source\Workspaces\Workspace\LMS\LMSPersonal-branch\DataAccessLibrary\obj\Debug\netcoreapp2.1\DataAccessLibrary.csprojAssemblyReference.cache
+C:\Users\100889\Source\Workspaces\Workspace\LMS\LMSPersonal-branch\DataAccessLibrary\obj\Debug\netcoreapp2.1\DataAccessLibrary.csproj.CoreCompileInputs.cache
+C:\Users\100889\Source\Workspaces\Workspace\LMS\LMSPersonal-branch\DataAccessLibrary\obj\Debug\netcoreapp2.1\DataAccessLibrary.AssemblyInfoInputs.cache
+C:\Users\100889\Source\Workspaces\Workspace\LMS\LMSPersonal-branch\DataAccessLibrary\obj\Debug\netcoreapp2.1\DataAccessLibrary.AssemblyInfo.cs
+C:\Users\100889\Source\Workspaces\Workspace\LMS\LMSPersonal-branch\DataAccessLibrary\obj\Debug\netcoreapp2.1\DataAccessLibrary.dll
+C:\Users\100889\Source\Workspaces\Workspace\LMS\LMSPersonal-branch\DataAccessLibrary\obj\Debug\netcoreapp2.1\DataAccessLibrary.pdb
+C:\Users\100889\Desktop\new Projects\LMSPersonal-branch\DataAccessLibrary\bin\Debug\netcoreapp2.1\DataAccessLibrary.deps.json
+C:\Users\100889\Desktop\new Projects\LMSPersonal-branch\DataAccessLibrary\bin\Debug\netcoreapp2.1\DataAccessLibrary.dll
+C:\Users\100889\Desktop\new Projects\LMSPersonal-branch\DataAccessLibrary\bin\Debug\netcoreapp2.1\DataAccessLibrary.pdb
+C:\Users\100889\Desktop\new Projects\LMSPersonal-branch\DataAccessLibrary\obj\Debug\netcoreapp2.1\DataAccessLibrary.csprojAssemblyReference.cache
+C:\Users\100889\Desktop\new Projects\LMSPersonal-branch\DataAccessLibrary\obj\Debug\netcoreapp2.1\DataAccessLibrary.csproj.CoreCompileInputs.cache
+C:\Users\100889\Desktop\new Projects\LMSPersonal-branch\DataAccessLibrary\obj\Debug\netcoreapp2.1\DataAccessLibrary.AssemblyInfoInputs.cache
+C:\Users\100889\Desktop\new Projects\LMSPersonal-branch\DataAccessLibrary\obj\Debug\netcoreapp2.1\DataAccessLibrary.AssemblyInfo.cs
+C:\Users\100889\Desktop\new Projects\LMSPersonal-branch\DataAccessLibrary\obj\Debug\netcoreapp2.1\DataAccessLibrary.dll
+C:\Users\100889\Desktop\new Projects\LMSPersonal-branch\DataAccessLibrary\obj\Debug\netcoreapp2.1\DataAccessLibrary.pdb
+C:\Users\100889\Desktop\New folder\LMSPersonal-branch\LMSPersonal-branch\DataAccessLibrary\bin\Debug\netcoreapp2.1\DataAccessLibrary.deps.json
+C:\Users\100889\Desktop\New folder\LMSPersonal-branch\LMSPersonal-branch\DataAccessLibrary\bin\Debug\netcoreapp2.1\DataAccessLibrary.dll
+C:\Users\100889\Desktop\New folder\LMSPersonal-branch\LMSPersonal-branch\DataAccessLibrary\bin\Debug\netcoreapp2.1\DataAccessLibrary.pdb
+C:\Users\100889\Desktop\New folder\LMSPersonal-branch\LMSPersonal-branch\DataAccessLibrary\obj\Debug\netcoreapp2.1\DataAccessLibrary.csprojAssemblyReference.cache
+C:\Users\100889\Desktop\New folder\LMSPersonal-branch\LMSPersonal-branch\DataAccessLibrary\obj\Debug\netcoreapp2.1\DataAccessLibrary.csproj.CoreCompileInputs.cache
+C:\Users\100889\Desktop\New folder\LMSPersonal-branch\LMSPersonal-branch\DataAccessLibrary\obj\Debug\netcoreapp2.1\DataAccessLibrary.AssemblyInfoInputs.cache
+C:\Users\100889\Desktop\New folder\LMSPersonal-branch\LMSPersonal-branch\DataAccessLibrary\obj\Debug\netcoreapp2.1\DataAccessLibrary.AssemblyInfo.cs
+C:\Users\100889\Desktop\New folder\LMSPersonal-branch\LMSPersonal-branch\DataAccessLibrary\obj\Debug\netcoreapp2.1\DataAccessLibrary.dll
+C:\Users\100889\Desktop\New folder\LMSPersonal-branch\LMSPersonal-branch\DataAccessLibrary\obj\Debug\netcoreapp2.1\DataAccessLibrary.pdb
+C:\Users\100889\Desktop\Personal loan Vapt\LMSPersonal-branch\LMSPersonal-branch\DataAccessLibrary\bin\Debug\netcoreapp2.1\DataAccessLibrary.deps.json
+C:\Users\100889\Desktop\Personal loan Vapt\LMSPersonal-branch\LMSPersonal-branch\DataAccessLibrary\bin\Debug\netcoreapp2.1\DataAccessLibrary.dll
+C:\Users\100889\Desktop\Personal loan Vapt\LMSPersonal-branch\LMSPersonal-branch\DataAccessLibrary\bin\Debug\netcoreapp2.1\DataAccessLibrary.pdb
+C:\Users\100889\Desktop\Personal loan Vapt\LMSPersonal-branch\LMSPersonal-branch\DataAccessLibrary\obj\Debug\netcoreapp2.1\DataAccessLibrary.csprojAssemblyReference.cache
+C:\Users\100889\Desktop\Personal loan Vapt\LMSPersonal-branch\LMSPersonal-branch\DataAccessLibrary\obj\Debug\netcoreapp2.1\DataAccessLibrary.csproj.CoreCompileInputs.cache
+C:\Users\100889\Desktop\Personal loan Vapt\LMSPersonal-branch\LMSPersonal-branch\DataAccessLibrary\obj\Debug\netcoreapp2.1\DataAccessLibrary.AssemblyInfoInputs.cache
+C:\Users\100889\Desktop\Personal loan Vapt\LMSPersonal-branch\LMSPersonal-branch\DataAccessLibrary\obj\Debug\netcoreapp2.1\DataAccessLibrary.AssemblyInfo.cs
+C:\Users\100889\Desktop\Personal loan Vapt\LMSPersonal-branch\LMSPersonal-branch\DataAccessLibrary\obj\Debug\netcoreapp2.1\DataAccessLibrary.dll
+C:\Users\100889\Desktop\Personal loan Vapt\LMSPersonal-branch\LMSPersonal-branch\DataAccessLibrary\obj\Debug\netcoreapp2.1\DataAccessLibrary.pdb
+C:\Users\101110\Desktop\Aug_Cibil_Rejection_Data\LMSPersonal-branch\LMSPersonal-branch\DataAccessLibrary\bin\Debug\netcoreapp2.1\DataAccessLibrary.deps.json
+C:\Users\101110\Desktop\Aug_Cibil_Rejection_Data\LMSPersonal-branch\LMSPersonal-branch\DataAccessLibrary\bin\Debug\netcoreapp2.1\DataAccessLibrary.dll
+C:\Users\101110\Desktop\Aug_Cibil_Rejection_Data\LMSPersonal-branch\LMSPersonal-branch\DataAccessLibrary\bin\Debug\netcoreapp2.1\DataAccessLibrary.pdb
+C:\Users\101110\Desktop\Aug_Cibil_Rejection_Data\LMSPersonal-branch\LMSPersonal-branch\DataAccessLibrary\obj\Debug\netcoreapp2.1\DataAccessLibrary.csprojAssemblyReference.cache
+C:\Users\101110\Desktop\Aug_Cibil_Rejection_Data\LMSPersonal-branch\LMSPersonal-branch\DataAccessLibrary\obj\Debug\netcoreapp2.1\DataAccessLibrary.csproj.CoreCompileInputs.cache
+C:\Users\101110\Desktop\Aug_Cibil_Rejection_Data\LMSPersonal-branch\LMSPersonal-branch\DataAccessLibrary\obj\Debug\netcoreapp2.1\DataAccessLibrary.AssemblyInfoInputs.cache
+C:\Users\101110\Desktop\Aug_Cibil_Rejection_Data\LMSPersonal-branch\LMSPersonal-branch\DataAccessLibrary\obj\Debug\netcoreapp2.1\DataAccessLibrary.AssemblyInfo.cs
+C:\Users\101110\Desktop\Aug_Cibil_Rejection_Data\LMSPersonal-branch\LMSPersonal-branch\DataAccessLibrary\obj\Debug\netcoreapp2.1\DataAccessLibrary.dll
+C:\Users\101110\Desktop\Aug_Cibil_Rejection_Data\LMSPersonal-branch\LMSPersonal-branch\DataAccessLibrary\obj\Debug\netcoreapp2.1\DataAccessLibrary.pdb
+D:\Finals\VAPT\dplapis\DataAccessLibrary\bin\Debug\netcoreapp2.1\DataAccessLibrary.deps.json
+D:\Finals\VAPT\dplapis\DataAccessLibrary\bin\Debug\netcoreapp2.1\DataAccessLibrary.dll
+D:\Finals\VAPT\dplapis\DataAccessLibrary\bin\Debug\netcoreapp2.1\DataAccessLibrary.pdb
+D:\Finals\VAPT\dplapis\DataAccessLibrary\obj\Debug\netcoreapp2.1\DataAccessLibrary.csprojAssemblyReference.cache
+D:\Finals\VAPT\dplapis\DataAccessLibrary\obj\Debug\netcoreapp2.1\DataAccessLibrary.csproj.CoreCompileInputs.cache
+D:\Finals\VAPT\dplapis\DataAccessLibrary\obj\Debug\netcoreapp2.1\DataAccessLibrary.AssemblyInfoInputs.cache
+D:\Finals\VAPT\dplapis\DataAccessLibrary\obj\Debug\netcoreapp2.1\DataAccessLibrary.AssemblyInfo.cs
+D:\Finals\VAPT\dplapis\DataAccessLibrary\obj\Debug\netcoreapp2.1\DataAccessLibrary.dll
+D:\Finals\VAPT\dplapis\DataAccessLibrary\obj\Debug\netcoreapp2.1\DataAccessLibrary.pdb
+D:\Procedure Backup\Customer Mergin\dplapis\DataAccessLibrary\bin\Debug\netcoreapp2.1\DataAccessLibrary.deps.json
+D:\Procedure Backup\Customer Mergin\dplapis\DataAccessLibrary\bin\Debug\netcoreapp2.1\DataAccessLibrary.runtimeconfig.json
+D:\Procedure Backup\Customer Mergin\dplapis\DataAccessLibrary\bin\Debug\netcoreapp2.1\DataAccessLibrary.runtimeconfig.dev.json
+D:\Procedure Backup\Customer Mergin\dplapis\DataAccessLibrary\bin\Debug\netcoreapp2.1\DataAccessLibrary.dll
+D:\Procedure Backup\Customer Mergin\dplapis\DataAccessLibrary\bin\Debug\netcoreapp2.1\DataAccessLibrary.pdb
+D:\Procedure Backup\Customer Mergin\dplapis\DataAccessLibrary\obj\Debug\netcoreapp2.1\DataAccessLibrary.csproj.AssemblyReference.cache
+D:\Procedure Backup\Customer Mergin\dplapis\DataAccessLibrary\obj\Debug\netcoreapp2.1\DataAccessLibrary.GeneratedMSBuildEditorConfig.editorconfig
+D:\Procedure Backup\Customer Mergin\dplapis\DataAccessLibrary\obj\Debug\netcoreapp2.1\DataAccessLibrary.AssemblyInfoInputs.cache
+D:\Procedure Backup\Customer Mergin\dplapis\DataAccessLibrary\obj\Debug\netcoreapp2.1\DataAccessLibrary.AssemblyInfo.cs
+D:\Procedure Backup\Customer Mergin\dplapis\DataAccessLibrary\obj\Debug\netcoreapp2.1\DataAccessLibrary.csproj.CoreCompileInputs.cache
+D:\Procedure Backup\Customer Mergin\dplapis\DataAccessLibrary\obj\Debug\netcoreapp2.1\DataAccessLibrary.dll
+D:\Procedure Backup\Customer Mergin\dplapis\DataAccessLibrary\obj\Debug\netcoreapp2.1\DataAccessLibrary.pdb
+D:\Procedure Backup\Customer Mergin\dplapis\DataAccessLibrary\obj\Debug\netcoreapp2.1\DataAccessLibrary.genruntimeconfig.cache
+D:\IS Audit DPL\dplapis\DataAccessLibrary\bin\Debug\netcoreapp2.1\DataAccessLibrary.deps.json
+D:\IS Audit DPL\dplapis\DataAccessLibrary\bin\Debug\netcoreapp2.1\DataAccessLibrary.runtimeconfig.json
+D:\IS Audit DPL\dplapis\DataAccessLibrary\bin\Debug\netcoreapp2.1\DataAccessLibrary.runtimeconfig.dev.json
+D:\IS Audit DPL\dplapis\DataAccessLibrary\bin\Debug\netcoreapp2.1\DataAccessLibrary.dll
+D:\IS Audit DPL\dplapis\DataAccessLibrary\bin\Debug\netcoreapp2.1\DataAccessLibrary.pdb
+D:\IS Audit DPL\dplapis\DataAccessLibrary\obj\Debug\netcoreapp2.1\DataAccessLibrary.csproj.AssemblyReference.cache
+D:\IS Audit DPL\dplapis\DataAccessLibrary\obj\Debug\netcoreapp2.1\DataAccessLibrary.GeneratedMSBuildEditorConfig.editorconfig
+D:\IS Audit DPL\dplapis\DataAccessLibrary\obj\Debug\netcoreapp2.1\DataAccessLibrary.AssemblyInfoInputs.cache
+D:\IS Audit DPL\dplapis\DataAccessLibrary\obj\Debug\netcoreapp2.1\DataAccessLibrary.AssemblyInfo.cs
+D:\IS Audit DPL\dplapis\DataAccessLibrary\obj\Debug\netcoreapp2.1\DataAccessLibrary.csproj.CoreCompileInputs.cache
+D:\IS Audit DPL\dplapis\DataAccessLibrary\obj\Debug\netcoreapp2.1\DataAccessLibrary.dll
+D:\IS Audit DPL\dplapis\DataAccessLibrary\obj\Debug\netcoreapp2.1\DataAccessLibrary.pdb
+D:\IS Audit DPL\dplapis\DataAccessLibrary\obj\Debug\netcoreapp2.1\DataAccessLibrary.genruntimeconfig.cache
+D:\IS Audit DPL -NEW\dplapis\DataAccessLibrary\bin\Debug\netcoreapp2.1\DataAccessLibrary.deps.json
+D:\IS Audit DPL -NEW\dplapis\DataAccessLibrary\bin\Debug\netcoreapp2.1\DataAccessLibrary.runtimeconfig.json
+D:\IS Audit DPL -NEW\dplapis\DataAccessLibrary\bin\Debug\netcoreapp2.1\DataAccessLibrary.runtimeconfig.dev.json
+D:\IS Audit DPL -NEW\dplapis\DataAccessLibrary\bin\Debug\netcoreapp2.1\DataAccessLibrary.dll
+D:\IS Audit DPL -NEW\dplapis\DataAccessLibrary\bin\Debug\netcoreapp2.1\DataAccessLibrary.pdb
+D:\IS Audit DPL -NEW\dplapis\DataAccessLibrary\obj\Debug\netcoreapp2.1\DataAccessLibrary.csproj.AssemblyReference.cache
+D:\IS Audit DPL -NEW\dplapis\DataAccessLibrary\obj\Debug\netcoreapp2.1\DataAccessLibrary.GeneratedMSBuildEditorConfig.editorconfig
+D:\IS Audit DPL -NEW\dplapis\DataAccessLibrary\obj\Debug\netcoreapp2.1\DataAccessLibrary.AssemblyInfoInputs.cache
+D:\IS Audit DPL -NEW\dplapis\DataAccessLibrary\obj\Debug\netcoreapp2.1\DataAccessLibrary.AssemblyInfo.cs
+D:\IS Audit DPL -NEW\dplapis\DataAccessLibrary\obj\Debug\netcoreapp2.1\DataAccessLibrary.csproj.CoreCompileInputs.cache
+D:\IS Audit DPL -NEW\dplapis\DataAccessLibrary\obj\Debug\netcoreapp2.1\DataAccessLibrary.dll
+D:\IS Audit DPL -NEW\dplapis\DataAccessLibrary\obj\Debug\netcoreapp2.1\DataAccessLibrary.pdb
+D:\IS Audit DPL -NEW\dplapis\DataAccessLibrary\obj\Debug\netcoreapp2.1\DataAccessLibrary.genruntimeconfig.cache

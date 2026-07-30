@@ -1,0 +1,64 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Web" ToolsVersion="15.0">
+  <PropertyGroup Label="Globals">
+    <SccProjectName>SAK</SccProjectName>
+    <SccProvider>SAK</SccProvider>
+    <SccAuxPath>SAK</SccAuxPath>
+    <SccLocalPath>SAK</SccLocalPath>
+  </PropertyGroup>
+  <PropertyGroup>
+    <TargetFramework>netcoreapp2.1</TargetFramework>
+    <FileUpgradeFlags>
+    </FileUpgradeFlags>
+    <UpgradeBackupLocation>
+    </UpgradeBackupLocation>
+    <OldToolsVersion>2.0</OldToolsVersion>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Remove="V1\BLL\APIClassManager.cs" />
+    <Compile Remove="V1\BLL\BranchMasterRepository.cs" />
+    <Compile Remove="V1\BLL\CommonMasterRepository.cs" />
+    <Compile Remove="V1\BLL\CountryRepository.cs" />
+    <Compile Remove="V1\BLL\FormFieldRangeManager.cs" />
+    <Compile Remove="V1\BLL\IBranchMasterRepository.cs" />
+    <Compile Remove="V1\BLL\ICommonMasterRepository.cs" />
+    <Compile Remove="V1\BLL\ICountryRepository.cs" />
+    <Compile Remove="V1\BLL\IEMICalculatorRepository.cs" />
+    <Compile Remove="V1\BLL\IHolidayMasterRepository.cs" />
+    <Compile Remove="V1\BLL\IIRRCalculatorRepository.cs" />
+    <Compile Remove="V1\Controllers\APIClassController.cs" />
+    <Compile Remove="V1\Controllers\CountryController.cs" />
+    <Compile Remove="V1\Controllers\FormFieldRangeController.cs" />
+    <Compile Remove="V1\Controllers\InstallmentPendingController.cs" />
+    <Compile Remove="V1\Controllers\LoanSearchController.cs" />
+    <Compile Remove="V1\Controllers\PaymentModeController.cs" />
+    <Compile Remove="V1\Controllers\PayUIntegrationController.cs" />
+    <Compile Remove="V1\Controllers\PendingChargeController.cs" />
+    <Compile Remove="V1\Models\Request\PayUIntegrationRequest.cs" />
+    <Compile Remove="V1\Models\Request\VerifyLoginOTPRequest.cs" />
+    <Compile Remove="V1\Models\Response\PayUIntegrationResponse.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="wwwroot\" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Properties\PublishProfiles\CustomProfile.pubxml.user" />
+    <None Include="Properties\PublishProfiles\FolderProfile.pubxml.user" />
+    <None Include="Properties\PublishProfiles\FolderProfile1.pubxml - Copy.user" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="jose-jwt" Version="5.3.0" />
+    <PackageReference Include="Microsoft.AspNetCore.All" Version="2.1.1" />
+    <PackageReference Include="Microsoft.AspNetCore.App" Version="2.1.1" />
+    <PackageReference Include="Microsoft.VisualStudio.Web.CodeGeneration.Design" Version="2.1.9" />
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.4" />
+    <PackageReference Include="Portable.BouncyCastle" Version="1.9.0" />
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="3.0.0" />
+    <PackageReference Include="System.Configuration.ConfigurationManager" Version="4.5.0" />
+    <PackageReference Include="System.Reflection.Emit" Version="4.3.0" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\APIBaseClassLibrary\APIBaseClassLibrary.csproj" />
+    <ProjectReference Include="..\DataAccessLibrary\DataAccessLibrary.csproj" />
+    <ProjectReference Include="..\GlobalValues\GlobalValues.csproj" />
+  </ItemGroup>
+</Project>

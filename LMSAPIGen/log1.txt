@@ -1,0 +1,15 @@
+{"customerdetails":[{"customer_id":"02610009532934","customer_name":"MANU K MADHU"}],"token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJodHRwOi8vc2NoZW1hcy54bWxzb2FwLm9yZy93cy8yMDA1LzA1L2lkZW50aXR5L2NsYWltcy9uYW1lIjoiMCwnNDAyMDEnLDUzODUwMyIsIm5iZiI6MTc3NjUwNzg0NSwiZXhwIjoxNzc2NTA3OTA1LCJpc3MiOiJodHRwOi8vbG9jYWxob3N0OjUwMDAiLCJhdWQiOiJodHRwOi8vbG9jYWxob3N0OjUwMDAifQ.MrtK2ptBHkD3ZpPOs6HVrF87y4l1zJsZM54qO53SzhA","status":{"flag":1,"code":1,"message":"Success","timeStamp":"18-Apr-2026 03:53:57"}}
+{"customerdetails":[{"customer_id":"02610009532934","customer_name":"MANU K MADHU"}],"token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJodHRwOi8vc2NoZW1hcy54bWxzb2FwLm9yZy93cy8yMDA1LzA1L2lkZW50aXR5L2NsYWltcy9uYW1lIjoiMCwnNDAyMDEnLDIwNTYzNSIsIm5iZiI6MTc3NjUwODUyMCwiZXhwIjoxNzc2NTA4NTgwLCJpc3MiOiJodHRwOi8vbG9jYWxob3N0OjUwMDAiLCJhdWQiOiJodHRwOi8vbG9jYWxob3N0OjUwMDAifQ.uJ5ekyEjh2wvJHVG_v1vUSlFcHnDDkOCA0VSWYU6qIk","status":{"flag":1,"code":1,"message":"Success","timeStamp":"18-Apr-2026 04:05:13"}}
+""
+""
+""
+""
+""
+""
+""
+""
+""
+http://uatsrv.manappuram.net/plapi_mobile_login/api/v1/AppNewLogin/NewAppLogin
+LMSAPIGen.V1.Models.Response.AppNewLoginResponse
+LMSAPIGen.V1.Models.Response.AppNewLoginResponse
+LMSAPIGen.V1.Models.Response.AppNewLoginResponse

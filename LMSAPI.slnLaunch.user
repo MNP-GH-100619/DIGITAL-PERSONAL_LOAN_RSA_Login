@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "LmsPersonal\\LmsPersonal.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "LMSAPIGen\\LMSAPIGen.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
