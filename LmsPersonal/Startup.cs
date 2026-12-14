@@ -1,17 +1,19 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Threading.Tasks;
+﻿using LMSAPI.V1.BLL;
+using LMSAPI.V1.Models;
 using Microsoft.AspNetCore.Builder;
 using Microsoft.AspNetCore.Hosting;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Logging;
 using Microsoft.Extensions.Options;
-using LMSAPI.V1.BLL;
-using LMSAPI.V1.Models;
+using Microsoft.OpenApi;
 using Swashbuckle.AspNetCore.Swagger;
-using Microsoft.AspNetCore.Mvc.Cors.Internal;
+using Swashbuckle.Swagger;
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Threading.Tasks;
+
 
 namespace LMSAPI
 {
@@ -39,11 +41,12 @@ namespace LMSAPI
                     policy => policy.WithOrigins(corsOrigin).AllowAnyHeader()
                .AllowAnyMethod().AllowCredentials());
             });
-            services.AddMvc(options =>
-            {
-                options.Filters.Add(new CorsAuthorizationFilterFactory("fiver"));
+            //services.AddMvc(options =>
+            //{
+            //    options.Filters.Add(new CorsAuthorizationFilterFactory("fiver"));
 
-            });
+            //});
+            services.AddControllers();
 
             services.AddSwaggerGen(options =>
             {
@@ -58,20 +61,47 @@ namespace LMSAPI
                 //});
                 //swagger added for documentation
 
-                options.SwaggerDoc("v1", new Info { Title = "My API", Version = "v1" });
-
-
-                options.AddSecurityDefinition("Bearer", new ApiKeyScheme
+                //options.SwaggerDoc("v1", new Info { Title = "My API", Version = "v1" });
+                options.SwaggerDoc("v1", new OpenApiInfo
                 {
-                    Description = "JWT Authorization header using the Bearer scheme. Example: \"Authorization: Bearer {token}\"",
+                    Title = "My API",
+                    Version = "v1"
+                });
+
+
+                options.AddSecurityDefinition("Bearer", new OpenApiSecurityScheme
+                {
+                    Description = "Enter JWT token",
                     Name = "Authorization",
-                    In = "header",
-                    Type = "apiKey"
+                    In = ParameterLocation.Header,
+                    Type = SecuritySchemeType.Http,
+                    Scheme = "bearer",
+                    BearerFormat = "JWT"
                 });
-                options.AddSecurityRequirement(new Dictionary<string, IEnumerable<string>>
-                {
-                    { "Bearer", new string[] { } }
-                });
+
+                options.AddSecurityRequirement(document =>
+                    new OpenApiSecurityRequirement
+                    {
+            {
+                new OpenApiSecuritySchemeReference(
+                    "Bearer",
+                    document
+                ),
+                new List<string>()
+            }
+                    });
+
+                //options.AddSecurityDefinition("Bearer", new ApiKeyScheme
+                //{
+                //    Description = "JWT Authorization header using the Bearer scheme. Example: \"Authorization: Bearer {token}\"",
+                //    Name = "Authorization",
+                //    In = "header",
+                //    Type = "apiKey"
+                //});
+                //options.AddSecurityRequirement(new Dictionary<string, IEnumerable<string>>
+                //{
+                //    { "Bearer", new string[] { } }
+                //});
 
             });
             services.AddMvc();

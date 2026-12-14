@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+This file is used by the publish/package process of your Web project. You can customize the behavior of this process
+by editing this MSBuild file. In order to learn more about this please visit https://go.microsoft.com/fwlink/?LinkID=208121. 
+-->
+<Project>
+  <PropertyGroup>
+    <_PublishTargetUrl>D:\rsadpllogin\public</_PublishTargetUrl>
+    <History>True|2026-12-12T03:38:31.7740211Z||;True|2026-12-11T09:07:26.6881081+05:30||;True|2026-12-05T12:13:32.3452999+05:30||;True|2026-12-04T16:25:55.9497437+05:30||;True|2026-12-04T16:25:37.9384244+05:30||;True|2026-12-04T14:24:38.0137787+05:30||;True|2026-12-04T12:20:35.2791652+05:30||;True|2026-12-03T15:28:33.2425310+05:30||;True|2026-12-03T14:22:04.0479548+05:30||;True|2026-12-02T09:23:12.1474553+05:30||;True|2026-12-01T12:38:13.0111935+05:30||;False|2026-12-01T12:34:23.3508905+05:30||;</History>
+    <LastFailureDetails />
+  </PropertyGroup>
+</Project>
