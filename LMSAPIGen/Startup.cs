@@ -6,6 +6,7 @@ using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
+using Microsoft.OpenApi;
 using Swashbuckle.AspNetCore.Swagger;
 using System;
 using System.Collections.Concurrent;
@@ -27,8 +28,16 @@ namespace LMSAPIGen
             // --- Swagger (minimal, no JWT) ---
             services.AddSwaggerGen(options =>
             {
-                options.SwaggerDoc("v1", new Info { Title = "LMSAPIGen", Version = "v1" });
+                options.SwaggerDoc("v1", new OpenApiInfo
+                {
+                    Title = "LMSAPIGen",
+                    Version = "v1"
+                });
             });
+            //services.AddSwaggerGen(options =>
+            //{
+            //    options.SwaggerDoc("v1", new Info { Title = "LMSAPIGen", Version = "v1" });
+            //});
 
             // --- Login rate limiter (singleton) ---
             // Defaults to 5 requests per 1 minute window per IP
